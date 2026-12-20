@@ -1,0 +1,1339 @@
+{
+  "question": "Disease-modifying Alzheimer's treatments",
+  "timestamp": "2026-12-20T20:40:53.201201Z",
+  "sources": [
+    {
+      "title": "The evolving landscape of Alzheimer’s disease therapy: From Aβ to tau: Cell",
+      "url": "https://www.cell.com/cell/fulltext/S0092-8674(25)01368-6",
+      "published_date": "2025-12-24T00:00:00.000Z",
+      "author": "Jean-Philippe Courade, Henrik Zetterberg, Günter U. Höglinger, Ilse Dewachter",
+      "highlights": [],
+      "text": "In the phase 3 randomized, placebo-controlled CLARITY AD trial, anti-Aβ immunotherapy using lecanemab significantly reduced Aβ plaques, improved biomarker levels, and slowed cognitive decline by 27% in patients with early AD (Figures 1 and 2).<sup>41</sup>\nIn the phase 3 randomized, placebo-controlled CLARITY AD trial, anti-Aβ immunotherapy using lecanemab significantly reduced Aβ plaques, improved biomarker levels, and slowed cognitive decline by 27% in patients with early AD (Figures 1 and 2).<sup>41</sup>\nSimilarly, promising results followed from the TRAILBLAZER-ALZ 2 phase 3 trial of donanemab, showing fast and efficient Aβ clearance and a 29% reduction in disease progression overall (CDR-SB [clinical dementia rating-sum of boxes]), which was up to 40% in patients with low to intermediate tau levels (Figures 1 and 2).<sup>40</sup>\n\nTherapeutic strategies targeting Aβ, including anti-Aβ immunization, have been intensively pursued to inhibit the initiation of the AD pathogenic process.<sup>5</sup><sup>,</sup><sup>14</sup><sup>,</sup><sup>32</sup><sup>,</sup><sup>33</sup><sup>,</sup><sup>34</sup><sup>,</sup><sup>35</sup><sup>,</sup><sup>36</sup><sup>,</sup><sup>37</sup><sup>,</sup><sup>38</sup> Aβ-targeting therapies underwent a long “unsuccessful” phase, often casting doubt on the underlying amyloid cascade hypothesis.<sup>35</sup><sup>,</sup><sup>36</sup> This optimization track finally converged on the recent breakthrough in anti-AD therapies with FDA approvals of anti-Aβ immunization therapies for lecanemab and donanemab.<sup>33</sup><sup>,</sup><sup>34</sup><sup>,</sup><sup>37</sup><sup>,</sup><sup>39</sup><sup>,</sup><sup>40</sup><sup>,</sup><sup>41</sup><sup>,</sup><sup>42</sup><sup>,</sup><sup>43</sup> Both show marked, near complete clearance of Aβ plaques in a drug dose-dependent manner, accompanied by a moderate slowing of cognitive deterioration.<sup>33</sup><sup>,</sup><sup>34</sup><sup>,</sup><sup>40</sup><sup>,</sup><sup>41</sup> In the phase 3 randomized, placebo-controlled CLARITY AD trial, anti-Aβ immunotherapy using lecanemab significantly reduced Aβ plaques, improved biomarker levels, and slowed cognitive decline by 27% in patients with early AD (Figures 1 and 2).<sup>41</sup> Lecanemab received first accelerated and subsequently full FDA approval in June 2023.",
+      "summary": null,
+      "evidence_type": "Peer-reviewed or scientific evidence",
+      "id": "S6"
+    },
+    {
+      "title": "Alzheimer’s Disease: From Molecular Pathogenesis to Disease-Modifying Therapies and Clinical Implementation in Aging Populations",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13615854/",
+      "published_date": "2026-09-22T00:00:00.000Z",
+      "author": "Azzam Zrineh, Rami Akwan, Roaa Darawsheh, Abeer Nasser, Muhammad M Elsharkawy",
+      "highlights": [],
+      "text": "The recognition that soluble species drive toxicity has influenced therapeutic development, with newer antibodies like lecanemab designed to preferentially target protofibrils rather than monomers or fibrillar deposits.40\n",
+      "summary": null,
+      "evidence_type": "Unclassified public evidence",
+      "id": "S3"
+    },
+    {
+      "title": "FDA Approves LEQEMBI IQLIK® (lecanemab-irmb) Subcutaneous Injection as an Initiation Dose for Early Alzheimer’s Disease | Biogen",
+      "url": "https://investors.biogen.com/news-releases/news-release-details/fda-approves-leqembi-iqlikr-lecanemab-irmb-subcutaneous",
+      "published_date": "2026-07-13T21:38:59.000Z",
+      "author": null,
+      "highlights": [],
+      "text": "The FDA approval of LEQEMBI IQLIK as an initiation dose is supported by a comprehensive clinical data package evaluating SC administration of lecanemab across multiple studies and a range of dosing regimens.\n",
+      "summary": null,
+      "evidence_type": "Company or industry-reported evidence",
+      "id": "S15"
+    },
+    {
+      "title": "Donanemab in Early Symptomatic Alzheimer Disease: The TRAILBLAZER-ALZ 2 Randomized Clinical Trial - PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10352931/",
+      "published_date": "2023-07-17T00:00:00.000Z",
+      "author": "John R Sims, Jennifer A Zimmer, Cynthia D Evans, Ming Lu, Paul Ardayfio",
+      "highlights": [],
+      "text": "Donanemab is an immunoglobulin G1 monoclonal antibody directed against insoluble, modified, N-terminal truncated form of β-amyloid present only in brain amyloid plaques.\n",
+      "summary": null,
+      "evidence_type": "Unclassified public evidence",
+      "id": "S20"
+    },
+    {
+      "title": "A Donanemab (LY3002813) Study in Participants With Preclinical Alzheimer's Disease (TRAILBLAZER-ALZ 3) (Clinical trial, NCT05026866)",
+      "url": "https://clinicaltrials.gov/study/NCT05026866",
+      "published_date": "2026-01-21T00:00:00.000Z",
+      "author": null,
+      "highlights": [],
+      "text": "Clinical trial · NCT05026866 · Phase 3 · Active, not recruiting · 2,996 participants (target) · Eli Lilly and Company · A Study of Donanemab Versus Placebo in Participants at Risk for Cognitive and Functional Decline of Alzheimer's Disease\n",
+      "summary": null,
+      "evidence_type": "Clinical trial registry",
+      "id": "S19"
+    },
+    {
+      "title": "Donanemab (Kisunla): Amyloid-beta (monoclonal antibody) · AssetMemo",
+      "url": "https://assetmemo.bio/drug/donanemab",
+      "published_date": null,
+      "author": null,
+      "highlights": [],
+      "text": "Donanemab (Kisunla)'s US approval (BLA 761248) is held by Eli Lilly.\n\nDonanemab (Kisunla)'s US approval (BLA 761248) is held by Eli Lilly.",
+      "summary": null,
+      "evidence_type": "Unclassified public evidence",
+      "id": "S22"
+    },
+    {
+      "title": "Remternetug | ALZFORUM",
+      "url": "https://www.alzforum.org/therapeutics/remternetug",
+      "published_date": "2025-10-02T00:00:00.000Z",
+      "author": "Maheshwari S, Singh A, Ansari VA, Mahmood T, Wasim R",
+      "highlights": [],
+      "text": "Remternetug, previously LY3372993, is an investigational monoclonal antibody.\n",
+      "summary": null,
+      "evidence_type": "Unclassified public evidence",
+      "id": "S27"
+    },
+    {
+      "title": "A Study of Remternetug (LY3372993) in Early Alzheimer's Disease (TRAILRUNNER-ALZ 3) (J1G-MC-LAKI) (Clinical trial, NCT06653153)",
+      "url": "https://clinicaltrials.gov/study/NCT06653153",
+      "published_date": "2026-11-23T00:00:00.000Z",
+      "author": null,
+      "highlights": [],
+      "text": "Clinical trial · NCT06653153 · 2024-515656-20-00 · U1111-1311-9148 · Phase 3 · Active, not recruiting · 1,400 participants (target) · Eli Lilly and Company · A Study of Remternetug Versus Placebo in Early Alzheimer's Disease Participants at Risk for Cognitive and Functional Decline\n",
+      "summary": null,
+      "evidence_type": "Clinical trial registry",
+      "id": "S25"
+    },
+    {
+      "title": "UCB Presents Encouraging Data on Bepranemab in Early Alzheimer’s Disease in Phase 2a Study at CTAD 2024 | UCB",
+      "url": "https://www.ucb.com/newsroom/press-releases/article/ucb-presents-encouraging-data-on-bepranemab-in-early-alzheimer-s-disease-in-phase-2a-study-at-ctad-2024",
+      "published_date": "2024-10-31T00:00:00.000Z",
+      "author": null,
+      "highlights": [],
+      "text": "In the overall study population, no beneficial effect of low- or high-dose bepranemab compared with placebo was observed on the primary endpoint, Clinical Dementia Rating Scale Sum of Boxes (CDR-SB) total score at Week 80 (CDR-SB is a measure of cognition and function).\n",
+      "summary": null,
+      "evidence_type": "Company or industry-reported evidence",
+      "id": "S32"
+    },
+    {
+      "title": "Safety, tolerability and biomarker results of bepranemab in participants with progressive supranuclear palsy: a randomised, multicentre, double-blind, placebo-controlled, phase 1b trial | BMJ Neurology Open",
+      "url": "https://neurologyopen.bmj.com/content/8/1/e001396",
+      "published_date": "2026-02-26T00:00:00.000Z",
+      "author": null,
+      "highlights": [],
+      "text": "Bepranemab is a recombinant, humanised, full-length immunoglobulin G4 monoclonal antibody binding to a mid-region tau epitope.\n",
+      "summary": null,
+      "evidence_type": "Company or industry-reported evidence",
+      "id": "S30"
+    },
+    {
+      "title": "UCB Delivers Strong Results, Raises 2026 Guidance and Positions for Next Growth Phase | UCB",
+      "url": "https://www.ucb.com/newsroom/press-releases/article/ucb-delivers-strong-results-raises-2026-guidance-and-positions-for-next-growth-phase",
+      "published_date": "2026-07-30T00:00:00.000Z",
+      "author": null,
+      "highlights": [],
+      "text": "Bepranemab advancing to a Phase 2 study in H1 2027.\n",
+      "summary": null,
+      "evidence_type": "Company or industry-reported evidence",
+      "id": "S33"
+    },
+    {
+      "title": "Alzheimer’s Disease: Clinical Trials to Watch",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13290110/",
+      "published_date": "2025-08-08T00:00:00.000Z",
+      "author": "Marwan Noel Sabbagh, Jessica Kennedy, Jad Majeed, Boris Decourt",
+      "highlights": [],
+      "text": "Preliminary results from an ongoing Phase II randomized, double-blind, placebo-controlled, parallel-group clinical trial in MCI and mild AD patients (NTC05399888) showed that higher intrathecal doses of BIIB080 (60 mg or 115 mg) reduced total-tau and p-tau-181 levels by over 50% in the cerebrospinal fluid 16.\n",
+      "summary": null,
+      "evidence_type": "Unclassified public evidence",
+      "id": "S5"
+    },
+    {
+      "title": "Diranersen | ALZFORUM",
+      "url": "https://www.alzforum.org/therapeutics/diranersen",
+      "published_date": "2026-07-24T00:00:00.000Z",
+      "author": null,
+      "highlights": [],
+      "text": "Name: Diranersen Synonyms: BIIB080, IONIS-MAPTRx, ISIS 814907 Therapy Type: DNA/RNA-based Target Type: Tau (timeline) Condition(s): Alzheimer's Disease U.S. FDA Status: Alzheimer's Disease (Phase 3) Company: Biogen, IONIS Pharmaceuticals\n",
+      "summary": null,
+      "evidence_type": "Unclassified public evidence",
+      "id": "S38"
+    },
+    {
+      "title": "A Study to Learn About the Safety of Diranersen (BIIB080) Injections and Whether They Can Improve Symptoms of Participants With Mild Cognitive Impairment Due to Alzheimer's Disease (AD) or Mild AD Dementia Between 50 to 80 Years of Age (CELIA) (Clinical trial, NCT05399888)",
+      "url": "https://clinicaltrials.gov/study/NCT05399888",
+      "published_date": "2026-06-30T00:00:00.000Z",
+      "author": null,
+      "highlights": [],
+      "text": "Clinical trial · NCT05399888 · 2022-501644-15-01 · Phase 2 · Active, not recruiting · 416 participants (actual) · Biogen · A Randomized, Double-Blind, Placebo-Controlled, Parallel-Group Study to Assess the Efficacy, Safety, and Tolerability of BIIB080 in Subjects With Mild Cognitive Impairment Due to Alzheimer's Disease or Mild Alzheimer's Disease Dementia\n\nClinical trial · NCT05399888 · 2022-501644-15-01 · Phase 2 · Active, not recruiting · 416 participants (actual) · Biogen · A Randomized, Double-Blind, Placebo-Controlled, Parallel-Group Study to Assess the Efficacy, Safety, and Tolerability of BIIB080 in Subjects With Mild Cognitive Impairment Due to Alzheimer's Disease or Mild Alzheimer's Disease Dementia",
+      "summary": null,
+      "evidence_type": "Clinical trial registry",
+      "id": "S39"
+    },
+    {
+      "title": "Safety, tolerability and biomarker results of bepranemab in participants with progressive supranuclear palsy: a randomised, multicentre, double-blind, placebo-controlled, phase 1b trial | BMJ Neurology Open",
+      "url": "https://neurologyopen.bmj.com/content/8/1/e001396",
+      "published_date": "2026-02-26T00:00:00.000Z",
+      "author": null,
+      "highlights": [],
+      "text": "Safety, tolerability and biomarker results of bepranemab in participants with progressive supranuclear palsy: a randomised, multicentre, double-blind, placebo-controlled, phase 1b trial | BMJ Neurology Open\n# Safety, tolerability and biomarker results of bepranemab in participants with progressive supranuclear palsy: a randomised, multicentre, double-blind, placebo-controlled, phase 1b trial\nBackground Preclinical evidence suggests targeting the mid-region of tau as a viable therapeutic strategy in diseases such as progressive supranuclear palsy (PSP): a rare, fatal, neurodegenerative tauopathy with no currently approved treatments. Bepranemab is a recombinant, humanised, full-length immunoglobulin G4 monoclonal antibody binding to a mid-region tau epitope. We assessed safety, tolerability and pharmacokinetics of bepranemab in participants with PSP.\nMethods PSP003 (NCT04185415), a multicentre, double-blind, placebo-controlled, phase 1b study, recruited participants in hospital settings across 13 centres. Participants (aged ≥40 years) met Movement Disorder Society-PSP criteria for possible/probable PSP, could walk ≥5 steps with minimal/no assistance and were stable on treatment for ≥2 weeks prior to baseline. Participants were randomised 3:1 to receive intravenous bepranemab (90 mg/kg) or placebo every 4 weeks for 52 weeks. Primary endpoint: incidence of treatment-emergent adverse events (TEAEs) from baseline to last visit.\nResults Twenty-five participants were enrolled (male: 44%; bepranemab n=18, placebo n=7). Seventeen (94.4%) in the bepranemab group reported ≥1 TEAE (five participants; ten investigational medicinal product (IMP)-related TEAEs), versus placebo (n=7; 100%). In the bepranemab and placebo groups, respectively, three participants (16.7%) and one participant (14.3%) discontinued due to TEAEs. Incidence of IMP-related TEAEs and severe TEAEs was similar between groups; no deaths were reported. Reduction (80.41%) in mean free tau cerebrospinal fluid levels was observed in the bepranemab group.\nConclusions Multiple doses of bepranemab 90 mg/kg were well tolerated with an acceptable safety profile in participants with PSP. High target occupancy was observed.\n- There are currently no approved therapies for progressive supranuclear palsy (PSP), and previous studies (gosuranemab: NCT03068468, n=486; tilavonemab: NCT02985879, n=377) investigating antibodies targeting the N-terminal region of human tau failed to demonstrate clinical efficacy. Thus, the need for an effective treatment to target tau in PSP remains. Bepranemab is a monoclonal antibody targeting the mid-region tau epitope (proximal to the microtubule binding region (MTBR)) in development for the treatment of tauopathies such as Alzheimer’s disease and PSP.\n- The levels of free unbound tau (containing the target epitope) in the cerebrospinal fluid (CSF) were reduced following administration of bepranemab, meaning a high target occupancy of bepranemab in the CSF was observed. Bepranemab was well tolerated, with an acceptable safety profile.",
+      "summary": null,
+      "evidence_type": "Company or industry-reported evidence",
+      "id": "S30"
+    },
+    {
+      "title": "New clinical and real-world data support a subcutaneous treatment pathway from initiation through maintenance treatment, offering dosing convenience for patients and care partners",
+      "url": "https://www.eisai.com/news/2026/pdf/enews202638pdf.pdf",
+      "published_date": null,
+      "author": "Eisai Co., Ltd.",
+      "highlights": [],
+      "text": "\nEisai serves as the lead of lecanemab development and regulatory submissions globally with both companies",
+      "summary": null,
+      "evidence_type": "Company or industry-reported evidence",
+      "id": "S16"
+    },
+    {
+      "title": "Remternetug - Eli Lilly and Company - AdisInsight",
+      "url": "https://adisinsight.springer.com/drugs/800053254?code=48c2c40a-0f91-473b-adb4-6bee5b08341e&error=cookies_not_supported",
+      "published_date": "2026-10-05T00:00:00.000Z",
+      "author": null,
+      "highlights": [],
+      "text": "\nRemternetug - Eli Lilly and Company - AdisInsight",
+      "summary": null,
+      "evidence_type": "Company or industry-reported evidence",
+      "id": "S23"
+    },
+    {
+      "title": "Bepranemab - UCB Biopharma - AdisInsight",
+      "url": "https://adisinsight.springer.com/drugs/800051515?code=77445aa1-32a7-482f-be80-d1d8874b85ed&error=cookies_not_supported",
+      "published_date": "2026-08-10T00:00:00.000Z",
+      "author": null,
+      "highlights": [],
+      "text": "\nBepranemab - UCB Biopharma - AdisInsight",
+      "summary": null,
+      "evidence_type": "Company or industry-reported evidence",
+      "id": "S31"
+    }
+  ],
+  "output": {
+    "content": {
+      "competitive_landscape": [
+        {
+          "candidate": "Lecanemab",
+          "fields": {
+            "company": {
+              "value": "For decades, therapeutic options remained limited to symptomatic interventions that could modestly and temporarily ameliorate cognitive decline without addressing underlying disease processes.6 Cholinesterase inhibitors and memantine, while useful for memory and alertness, never prevent progression.7,8 The landscape began shifting dramatically in recent years, however, with the emergence of disease-modifying therapies targeting amyloid-β pathology.9 The controversial 2021 accelerated approval of aducanumab,10 followed by the 2023 traditional FDA approval of lecanemab, and the 2024 approval of donanemab, marked watershed moments suggesting that pharmacological modification of AD progression might finally be achievable.11–14 Yet these advances have ignited fierce debates about clinical meaningfulness, cost-effectiveness, safety profiles, and equitable access—debates that reflect both genuine scientific uncertainty and the profound stakes involved.8",
+              "status": "supported",
+              "validation": "explicit_candidate_field_passage",
+              "citations": [
+                {
+                  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13615854/",
+                  "excerpt": "For decades, therapeutic options remained limited to symptomatic interventions that could modestly and temporarily ameliorate cognitive decline without addressing underlying disease processes.6 Cholinesterase inhibitors and memantine, while useful for memory and alertness, never prevent progression.7,8 The landscape began shifting dramatically in recent years, however, with the emergence of disease-modifying therapies targeting amyloid-β pathology.9 The controversial 2021 accelerated approval of aducanumab,10 followed by the 2023 traditional FDA approval of lecanemab, and the 2024 approval of donanemab, marked watershed moments suggesting that pharmacological modification of AD progression might finally be achievable.11–14 Yet these advances have ignited fierce debates about clinical meaningfulness, cost-effectiveness, safety profiles, and equitable access—debates that reflect both genuine scientific uncertainty and the profound stakes involved.8",
+                  "published_date": "2026-09-22T00:00:00.000Z"
+                }
+              ]
+            },
+            "mechanism": {
+              "value": "Critically, it is increasingly recognized that small soluble Aβ oligomers, rather than monomeric or fibrillar Aβ species, may represent the principal neurotoxic species in Alzheimer’s disease.36 These soluble aggregates disrupt synaptic function through multiple mechanisms, including interference with long-term potentiation, induction of calcium dyshomeostasis through interactions with glutamate receptors (particularly N-methyl-D-aspartate [NMDA] and metabotropic glutamate receptor 5 [mGluR5]), mitochondrial dysfunction, and promotion of oxidative stress.37–39 The recognition that soluble species drive toxicity has influenced therapeutic development, with newer antibodies like lecanemab designed to preferentially target protofibrils rather than monomers or fibrillar deposits.40",
+              "status": "supported",
+              "validation": "explicit_candidate_field_passage",
+              "citations": [
+                {
+                  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13615854/",
+                  "excerpt": "Critically, it is increasingly recognized that small soluble Aβ oligomers, rather than monomeric or fibrillar Aβ species, may represent the principal neurotoxic species in Alzheimer’s disease.36 These soluble aggregates disrupt synaptic function through multiple mechanisms, including interference with long-term potentiation, induction of calcium dyshomeostasis through interactions with glutamate receptors (particularly N-methyl-D-aspartate [NMDA] and metabotropic glutamate receptor 5 [mGluR5]), mitochondrial dysfunction, and promotion of oxidative stress.37–39 The recognition that soluble species drive toxicity has influenced therapeutic development, with newer antibodies like lecanemab designed to preferentially target protofibrils rather than monomers or fibrillar deposits.40",
+                  "published_date": "2026-09-22T00:00:00.000Z"
+                }
+              ]
+            },
+            "phase": {
+              "value": "Therapeutic strategies targeting Aβ, including anti-Aβ immunization, have been intensively pursued to inhibit the initiation of the AD pathogenic process.<sup>5</sup><sup>,</sup><sup>14</sup><sup>,</sup><sup>32</sup><sup>,</sup><sup>33</sup><sup>,</sup><sup>34</sup><sup>,</sup><sup>35</sup><sup>,</sup><sup>36</sup><sup>,</sup><sup>37</sup><sup>,</sup><sup>38</sup> Aβ-targeting therapies underwent a long “unsuccessful” phase, often casting doubt on the underlying amyloid cascade hypothesis.<sup>35</sup><sup>,</sup><sup>36</sup> This optimization track finally converged on the recent breakthrough in anti-AD therapies with FDA approvals of anti-Aβ immunization therapies for lecanemab and donanemab.<sup>33</sup><sup>,</sup><sup>34</sup><sup>,</sup><sup>37</sup><sup>,</sup><sup>39</sup><sup>,</sup><sup>40</sup><sup>,</sup><sup>41</sup><sup>,</sup><sup>42</sup><sup>,</sup><sup>43</sup> Both show marked, near complete clearance of Aβ plaques in a drug dose-dependent manner, accompanied by a moderate slowing of cognitive deterioration.<sup>33</sup><sup>,</sup><sup>34</sup><sup>,</sup><sup>40</sup><sup>,</sup><sup>41</sup> In the phase 3 randomized, placebo-controlled CLARITY AD trial, anti-Aβ immunotherapy using lecanemab significantly reduced Aβ plaques, improved biomarker levels, and slowed cognitive decline by 27% in patients with early AD (Figures 1 and 2).<sup>41</sup> Lecanemab received first accelerated and subsequently full FDA approval in June 2023.",
+              "status": "supported",
+              "validation": "explicit_candidate_field_passage",
+              "citations": [
+                {
+                  "url": "https://www.cell.com/cell/fulltext/S0092-8674(25)01368-6",
+                  "excerpt": "Therapeutic strategies targeting Aβ, including anti-Aβ immunization, have been intensively pursued to inhibit the initiation of the AD pathogenic process.<sup>5</sup><sup>,</sup><sup>14</sup><sup>,</sup><sup>32</sup><sup>,</sup><sup>33</sup><sup>,</sup><sup>34</sup><sup>,</sup><sup>35</sup><sup>,</sup><sup>36</sup><sup>,</sup><sup>37</sup><sup>,</sup><sup>38</sup> Aβ-targeting therapies underwent a long “unsuccessful” phase, often casting doubt on the underlying amyloid cascade hypothesis.<sup>35</sup><sup>,</sup><sup>36</sup> This optimization track finally converged on the recent breakthrough in anti-AD therapies with FDA approvals of anti-Aβ immunization therapies for lecanemab and donanemab.<sup>33</sup><sup>,</sup><sup>34</sup><sup>,</sup><sup>37</sup><sup>,</sup><sup>39</sup><sup>,</sup><sup>40</sup><sup>,</sup><sup>41</sup><sup>,</sup><sup>42</sup><sup>,</sup><sup>43</sup> Both show marked, near complete clearance of Aβ plaques in a drug dose-dependent manner, accompanied by a moderate slowing of cognitive deterioration.<sup>33</sup><sup>,</sup><sup>34</sup><sup>,</sup><sup>40</sup><sup>,</sup><sup>41</sup> In the phase 3 randomized, placebo-controlled CLARITY AD trial, anti-Aβ immunotherapy using lecanemab significantly reduced Aβ plaques, improved biomarker levels, and slowed cognitive decline by 27% in patients with early AD (Figures 1 and 2).<sup>41</sup> Lecanemab received first accelerated and subsequently full FDA approval in June 2023.",
+                  "published_date": "2025-12-24T00:00:00.000Z"
+                }
+              ]
+            },
+            "efficacy": {
+              "value": "Therapeutic strategies targeting Aβ, including anti-Aβ immunization, have been intensively pursued to inhibit the initiation of the AD pathogenic process.<sup>5</sup><sup>,</sup><sup>14</sup><sup>,</sup><sup>32</sup><sup>,</sup><sup>33</sup><sup>,</sup><sup>34</sup><sup>,</sup><sup>35</sup><sup>,</sup><sup>36</sup><sup>,</sup><sup>37</sup><sup>,</sup><sup>38</sup> Aβ-targeting therapies underwent a long “unsuccessful” phase, often casting doubt on the underlying amyloid cascade hypothesis.<sup>35</sup><sup>,</sup><sup>36</sup> This optimization track finally converged on the recent breakthrough in anti-AD therapies with FDA approvals of anti-Aβ immunization therapies for lecanemab and donanemab.<sup>33</sup><sup>,</sup><sup>34</sup><sup>,</sup><sup>37</sup><sup>,</sup><sup>39</sup><sup>,</sup><sup>40</sup><sup>,</sup><sup>41</sup><sup>,</sup><sup>42</sup><sup>,</sup><sup>43</sup> Both show marked, near complete clearance of Aβ plaques in a drug dose-dependent manner, accompanied by a moderate slowing of cognitive deterioration.<sup>33</sup><sup>,</sup><sup>34</sup><sup>,</sup><sup>40</sup><sup>,</sup><sup>41</sup> In the phase 3 randomized, placebo-controlled CLARITY AD trial, anti-Aβ immunotherapy using lecanemab significantly reduced Aβ plaques, improved biomarker levels, and slowed cognitive decline by 27% in patients with early AD (Figures 1 and 2).<sup>41</sup> Lecanemab received first accelerated and subsequently full FDA approval in June 2023.",
+              "status": "supported",
+              "validation": "explicit_candidate_field_passage",
+              "citations": [
+                {
+                  "url": "https://www.cell.com/cell/fulltext/S0092-8674(25)01368-6",
+                  "excerpt": "Therapeutic strategies targeting Aβ, including anti-Aβ immunization, have been intensively pursued to inhibit the initiation of the AD pathogenic process.<sup>5</sup><sup>,</sup><sup>14</sup><sup>,</sup><sup>32</sup><sup>,</sup><sup>33</sup><sup>,</sup><sup>34</sup><sup>,</sup><sup>35</sup><sup>,</sup><sup>36</sup><sup>,</sup><sup>37</sup><sup>,</sup><sup>38</sup> Aβ-targeting therapies underwent a long “unsuccessful” phase, often casting doubt on the underlying amyloid cascade hypothesis.<sup>35</sup><sup>,</sup><sup>36</sup> This optimization track finally converged on the recent breakthrough in anti-AD therapies with FDA approvals of anti-Aβ immunization therapies for lecanemab and donanemab.<sup>33</sup><sup>,</sup><sup>34</sup><sup>,</sup><sup>37</sup><sup>,</sup><sup>39</sup><sup>,</sup><sup>40</sup><sup>,</sup><sup>41</sup><sup>,</sup><sup>42</sup><sup>,</sup><sup>43</sup> Both show marked, near complete clearance of Aβ plaques in a drug dose-dependent manner, accompanied by a moderate slowing of cognitive deterioration.<sup>33</sup><sup>,</sup><sup>34</sup><sup>,</sup><sup>40</sup><sup>,</sup><sup>41</sup> In the phase 3 randomized, placebo-controlled CLARITY AD trial, anti-Aβ immunotherapy using lecanemab significantly reduced Aβ plaques, improved biomarker levels, and slowed cognitive decline by 27% in patients with early AD (Figures 1 and 2).<sup>41</sup> Lecanemab received first accelerated and subsequently full FDA approval in June 2023.",
+                  "published_date": "2025-12-24T00:00:00.000Z"
+                }
+              ]
+            },
+            "safety": {
+              "value": "The two anti-Aβ mABs that have recently received regulatory approval, namely lecanemab and donanemab are increasingly being deployed in daily clinical practice to treat patients at early stages of AD However, because they have modest therapeutic efficacy overall (i.e., 27-29% slowing of cognitive decline in aggregate), and because of their risk to induce ARIAs and other adverse events, additional therapeutic agents with higher efficacy and better safety profiles are currently being developed and tested in AD patients.",
+              "status": "supported",
+              "validation": "explicit_candidate_field_passage",
+              "citations": [
+                {
+                  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13290110/",
+                  "excerpt": "The two anti-Aβ mABs that have recently received regulatory approval, namely lecanemab and donanemab are increasingly being deployed in daily clinical practice to treat patients at early stages of AD However, because they have modest therapeutic efficacy overall (i.e., 27-29% slowing of cognitive decline in aggregate), and because of their risk to induce ARIAs and other adverse events, additional therapeutic agents with higher efficacy and better safety profiles are currently being developed and tested in AD patients.",
+                  "published_date": "2025-08-08T00:00:00.000Z"
+                }
+              ]
+            },
+            "differentiation": {
+              "value": "Therapeutic strategies targeting Aβ, including anti-Aβ immunization, have been intensively pursued to inhibit the initiation of the AD pathogenic process.<sup>5</sup><sup>,</sup><sup>14</sup><sup>,</sup><sup>32</sup><sup>,</sup><sup>33</sup><sup>,</sup><sup>34</sup><sup>,</sup><sup>35</sup><sup>,</sup><sup>36</sup><sup>,</sup><sup>37</sup><sup>,</sup><sup>38</sup> Aβ-targeting therapies underwent a long “unsuccessful” phase, often casting doubt on the underlying amyloid cascade hypothesis.<sup>35</sup><sup>,</sup><sup>36</sup> This optimization track finally converged on the recent breakthrough in anti-AD therapies with FDA approvals of anti-Aβ immunization therapies for lecanemab and donanemab.<sup>33</sup><sup>,</sup><sup>34</sup><sup>,</sup><sup>37</sup><sup>,</sup><sup>39</sup><sup>,</sup><sup>40</sup><sup>,</sup><sup>41</sup><sup>,</sup><sup>42</sup><sup>,</sup><sup>43</sup> Both show marked, near complete clearance of Aβ plaques in a drug dose-dependent manner, accompanied by a moderate slowing of cognitive deterioration.<sup>33</sup><sup>,</sup><sup>34</sup><sup>,</sup><sup>40</sup><sup>,</sup><sup>41</sup> In the phase 3 randomized, placebo-controlled CLARITY AD trial, anti-Aβ immunotherapy using lecanemab significantly reduced Aβ plaques, improved biomarker levels, and slowed cognitive decline by 27% in patients with early AD (Figures 1 and 2).<sup>41</sup> Lecanemab received first accelerated and subsequently full FDA approval in June 2023.",
+              "status": "supported",
+              "validation": "explicit_candidate_field_passage",
+              "citations": [
+                {
+                  "url": "https://www.cell.com/cell/fulltext/S0092-8674(25)01368-6",
+                  "excerpt": "Therapeutic strategies targeting Aβ, including anti-Aβ immunization, have been intensively pursued to inhibit the initiation of the AD pathogenic process.<sup>5</sup><sup>,</sup><sup>14</sup><sup>,</sup><sup>32</sup><sup>,</sup><sup>33</sup><sup>,</sup><sup>34</sup><sup>,</sup><sup>35</sup><sup>,</sup><sup>36</sup><sup>,</sup><sup>37</sup><sup>,</sup><sup>38</sup> Aβ-targeting therapies underwent a long “unsuccessful” phase, often casting doubt on the underlying amyloid cascade hypothesis.<sup>35</sup><sup>,</sup><sup>36</sup> This optimization track finally converged on the recent breakthrough in anti-AD therapies with FDA approvals of anti-Aβ immunization therapies for lecanemab and donanemab.<sup>33</sup><sup>,</sup><sup>34</sup><sup>,</sup><sup>37</sup><sup>,</sup><sup>39</sup><sup>,</sup><sup>40</sup><sup>,</sup><sup>41</sup><sup>,</sup><sup>42</sup><sup>,</sup><sup>43</sup> Both show marked, near complete clearance of Aβ plaques in a drug dose-dependent manner, accompanied by a moderate slowing of cognitive deterioration.<sup>33</sup><sup>,</sup><sup>34</sup><sup>,</sup><sup>40</sup><sup>,</sup><sup>41</sup> In the phase 3 randomized, placebo-controlled CLARITY AD trial, anti-Aβ immunotherapy using lecanemab significantly reduced Aβ plaques, improved biomarker levels, and slowed cognitive decline by 27% in patients with early AD (Figures 1 and 2).<sup>41</sup> Lecanemab received first accelerated and subsequently full FDA approval in June 2023.",
+                  "published_date": "2025-12-24T00:00:00.000Z"
+                }
+              ]
+            },
+            "milestones": {
+              "value": null,
+              "status": "not_retrieved",
+              "validation": "no_validated_evidence",
+              "citations": []
+            },
+            "trial_context": {
+              "value": "Therapeutic strategies targeting Aβ, including anti-Aβ immunization, have been intensively pursued to inhibit the initiation of the AD pathogenic process.<sup>5</sup><sup>,</sup><sup>14</sup><sup>,</sup><sup>32</sup><sup>,</sup><sup>33</sup><sup>,</sup><sup>34</sup><sup>,</sup><sup>35</sup><sup>,</sup><sup>36</sup><sup>,</sup><sup>37</sup><sup>,</sup><sup>38</sup> Aβ-targeting therapies underwent a long “unsuccessful” phase, often casting doubt on the underlying amyloid cascade hypothesis.<sup>35</sup><sup>,</sup><sup>36</sup> This optimization track finally converged on the recent breakthrough in anti-AD therapies with FDA approvals of anti-Aβ immunization therapies for lecanemab and donanemab.<sup>33</sup><sup>,</sup><sup>34</sup><sup>,</sup><sup>37</sup><sup>,</sup><sup>39</sup><sup>,</sup><sup>40</sup><sup>,</sup><sup>41</sup><sup>,</sup><sup>42</sup><sup>,</sup><sup>43</sup> Both show marked, near complete clearance of Aβ plaques in a drug dose-dependent manner, accompanied by a moderate slowing of cognitive deterioration.<sup>33</sup><sup>,</sup><sup>34</sup><sup>,</sup><sup>40</sup><sup>,</sup><sup>41</sup> In the phase 3 randomized, placebo-controlled CLARITY AD trial, anti-Aβ immunotherapy using lecanemab significantly reduced Aβ plaques, improved biomarker levels, and slowed cognitive decline by 27% in patients with early AD (Figures 1 and 2).<sup>41</sup> Lecanemab received first accelerated and subsequently full FDA approval in June 2023.",
+              "status": "supported",
+              "validation": "explicit_candidate_field_passage",
+              "citations": [
+                {
+                  "url": "https://www.cell.com/cell/fulltext/S0092-8674(25)01368-6",
+                  "excerpt": "Therapeutic strategies targeting Aβ, including anti-Aβ immunization, have been intensively pursued to inhibit the initiation of the AD pathogenic process.<sup>5</sup><sup>,</sup><sup>14</sup><sup>,</sup><sup>32</sup><sup>,</sup><sup>33</sup><sup>,</sup><sup>34</sup><sup>,</sup><sup>35</sup><sup>,</sup><sup>36</sup><sup>,</sup><sup>37</sup><sup>,</sup><sup>38</sup> Aβ-targeting therapies underwent a long “unsuccessful” phase, often casting doubt on the underlying amyloid cascade hypothesis.<sup>35</sup><sup>,</sup><sup>36</sup> This optimization track finally converged on the recent breakthrough in anti-AD therapies with FDA approvals of anti-Aβ immunization therapies for lecanemab and donanemab.<sup>33</sup><sup>,</sup><sup>34</sup><sup>,</sup><sup>37</sup><sup>,</sup><sup>39</sup><sup>,</sup><sup>40</sup><sup>,</sup><sup>41</sup><sup>,</sup><sup>42</sup><sup>,</sup><sup>43</sup> Both show marked, near complete clearance of Aβ plaques in a drug dose-dependent manner, accompanied by a moderate slowing of cognitive deterioration.<sup>33</sup><sup>,</sup><sup>34</sup><sup>,</sup><sup>40</sup><sup>,</sup><sup>41</sup> In the phase 3 randomized, placebo-controlled CLARITY AD trial, anti-Aβ immunotherapy using lecanemab significantly reduced Aβ plaques, improved biomarker levels, and slowed cognitive decline by 27% in patients with early AD (Figures 1 and 2).<sup>41</sup> Lecanemab received first accelerated and subsequently full FDA approval in June 2023.",
+                  "published_date": "2025-12-24T00:00:00.000Z"
+                }
+              ]
+            },
+            "administration": {
+              "value": "Lecanemab-irmb is a clear to very opalescent, colorless to pale yellow solution, available as: Intravenous Infusion Injection: 500 mg/5 mL (100 mg/mL) in a single-dose vial Injection: 200 mg/2 mL (100 mg/mL) in a single-dose vial Subcutaneous Injection Injection: 250 mg/1.25 mL (200 mg/mL) in a single-dose prefilled LEQEMBI IQLIK ® autoinjector Injection: 360 mg/1.8 mL (200 mg/mL) in a single-dose prefilled LEQEMBI IQLIK ® autoinjector Intravenous Infusion Injection: 500 mg/5 mL (100 mg/mL) in a single-dose vial ( 3 ) Injection: 200 mg/2 mL (100 mg/mL) in a single-dose vial ( 3 ) Subcutaneous Injection Injection: 250 mg/1.25 mL (200 mg/mL) in a single-dose prefilled LEQEMBI IQLIK ® autoinjector ( 3 ) Injection: 360 mg/1.8 mL (200 mg/mL) in a single-dose prefilled LEQEMBI IQLIK ® autoinjector ( 3 )",
+              "status": "supported",
+              "validation": "field_grounded_source_passage_recovery",
+              "citations": [
+                {
+                  "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9d1ff786-e577-410a-a273-c4d7d0e4e975",
+                  "excerpt": "Lecanemab-irmb is a clear to very opalescent, colorless to pale yellow solution, available as: Intravenous Infusion Injection: 500 mg/5 mL (100 mg/mL) in a single-dose vial Injection: 200 mg/2 mL (100 mg/mL) in a single-dose vial Subcutaneous Injection Injection: 250 mg/1.25 mL (200 mg/mL) in a single-dose prefilled LEQEMBI IQLIK ® autoinjector Injection: 360 mg/1.8 mL (200 mg/mL) in a single-dose prefilled LEQEMBI IQLIK ® autoinjector Intravenous Infusion Injection: 500 mg/5 mL (100 mg/mL) in a single-dose vial ( 3 ) Injection: 200 mg/2 mL (100 mg/mL) in a single-dose vial ( 3 ) Subcutaneous Injection Injection: 250 mg/1.25 mL (200 mg/mL) in a single-dose prefilled LEQEMBI IQLIK ® autoinjector ( 3 ) Injection: 360 mg/1.8 mL (200 mg/mL) in a single-dose prefilled LEQEMBI IQLIK ® autoinjector ( 3 )",
+                  "published_date": "2026-07-21T00:00:00.000Z"
+                }
+              ]
+            },
+            "latest_development": {
+              "value": "### Lecanemab showed favorable results on clinical assessment scores at 18 months, including among individuals with early Alzheimer’s disease (AD) who were α-synuclein positive, a subgroup associated with higher amyloid burden and faster clinical decline",
+              "status": "supported",
+              "validation": "field_grounded_source_passage_recovery",
+              "citations": [
+                {
+                  "url": "https://investors.biogen.com/news-releases/news-release-details/clarity-ad-csf-substudy-findings-lecanemab-treatment-and",
+                  "excerpt": "### Lecanemab showed favorable results on clinical assessment scores at 18 months, including among individuals with early Alzheimer’s disease (AD) who were α-synuclein positive, a subgroup associated with higher amyloid burden and faster clinical decline",
+                  "published_date": "2026-11-19T18:35:29.000Z"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "candidate": "Donanemab",
+          "fields": {
+            "company": {
+              "value": "For decades, therapeutic options remained limited to symptomatic interventions that could modestly and temporarily ameliorate cognitive decline without addressing underlying disease processes.6 Cholinesterase inhibitors and memantine, while useful for memory and alertness, never prevent progression.7,8 The landscape began shifting dramatically in recent years, however, with the emergence of disease-modifying therapies targeting amyloid-β pathology.9 The controversial 2021 accelerated approval of aducanumab,10 followed by the 2023 traditional FDA approval of lecanemab, and the 2024 approval of donanemab, marked watershed moments suggesting that pharmacological modification of AD progression might finally be achievable.11–14 Yet these advances have ignited fierce debates about clinical meaningfulness, cost-effectiveness, safety profiles, and equitable access—debates that reflect both genuine scientific uncertainty and the profound stakes involved.8",
+              "status": "supported",
+              "validation": "explicit_candidate_field_passage",
+              "citations": [
+                {
+                  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13615854/",
+                  "excerpt": "For decades, therapeutic options remained limited to symptomatic interventions that could modestly and temporarily ameliorate cognitive decline without addressing underlying disease processes.6 Cholinesterase inhibitors and memantine, while useful for memory and alertness, never prevent progression.7,8 The landscape began shifting dramatically in recent years, however, with the emergence of disease-modifying therapies targeting amyloid-β pathology.9 The controversial 2021 accelerated approval of aducanumab,10 followed by the 2023 traditional FDA approval of lecanemab, and the 2024 approval of donanemab, marked watershed moments suggesting that pharmacological modification of AD progression might finally be achievable.11–14 Yet these advances have ignited fierce debates about clinical meaningfulness, cost-effectiveness, safety profiles, and equitable access—debates that reflect both genuine scientific uncertainty and the profound stakes involved.8",
+                  "published_date": "2026-09-22T00:00:00.000Z"
+                }
+              ]
+            },
+            "mechanism": {
+              "value": "This included the testing of multiple antibodies targeting different Aβ epitopes (various N-terminal or mid-region epitopes), and with different affinities for smaller to larger aggregates (including, non-exhaustively, bapineuzumab, solanezumab, crenezumab, gantenerumab, aducanumab, lecanemab, and donanemab),<sup>33</sup><sup>,</sup><sup>34</sup><sup>,</sup><sup>44</sup><sup>,</sup><sup>45</sup><sup>,</sup><sup>48</sup> on a path toward increasing insights into antibody mode of action (MoA) and more effective trials (Figure 2 and comprehensively reviewed in Boxer et al.",
+              "status": "supported",
+              "validation": "explicit_candidate_field_passage",
+              "citations": [
+                {
+                  "url": "https://www.cell.com/cell/fulltext/S0092-8674(25)01368-6",
+                  "excerpt": "This included the testing of multiple antibodies targeting different Aβ epitopes (various N-terminal or mid-region epitopes), and with different affinities for smaller to larger aggregates (including, non-exhaustively, bapineuzumab, solanezumab, crenezumab, gantenerumab, aducanumab, lecanemab, and donanemab),<sup>33</sup><sup>,</sup><sup>34</sup><sup>,</sup><sup>44</sup><sup>,</sup><sup>45</sup><sup>,</sup><sup>48</sup> on a path toward increasing insights into antibody mode of action (MoA) and more effective trials (Figure 2 and comprehensively reviewed in Boxer et al.",
+                  "published_date": "2025-12-24T00:00:00.000Z"
+                }
+              ]
+            },
+            "phase": {
+              "value": "A Donanemab (LY3002813) Study in Participants With Preclinical Alzheimer's Disease (TRAILBLAZER-ALZ 3) (Clinical trial, NCT05026866) Clinical trial · NCT05026866 · Phase 3 · Active, not recruiting · 2,996 participants (target) · Eli Lilly and Company · A Study of Donanemab Versus Placebo in Participants at Risk for Cognitive and Functional Decline of Alzheimer's Disease",
+              "status": "supported",
+              "validation": "verbatim_candidate_passage_and_field_grounding",
+              "citations": [
+                {
+                  "url": "https://clinicaltrials.gov/study/NCT05026866",
+                  "excerpt": "A Donanemab (LY3002813) Study in Participants With Preclinical Alzheimer's Disease (TRAILBLAZER-ALZ 3) (Clinical trial, NCT05026866) Clinical trial · NCT05026866 · Phase 3 · Active, not recruiting · 2,996 participants (target) · Eli Lilly and Company · A Study of Donanemab Versus Placebo in Participants at Risk for Cognitive and Functional Decline of Alzheimer's Disease",
+                  "published_date": "2026-01-21T00:00:00.000Z"
+                }
+              ]
+            },
+            "efficacy": {
+              "value": "Therapeutic strategies targeting Aβ, including anti-Aβ immunization, have been intensively pursued to inhibit the initiation of the AD pathogenic process.<sup>5</sup><sup>,</sup><sup>14</sup><sup>,</sup><sup>32</sup><sup>,</sup><sup>33</sup><sup>,</sup><sup>34</sup><sup>,</sup><sup>35</sup><sup>,</sup><sup>36</sup><sup>,</sup><sup>37</sup><sup>,</sup><sup>38</sup> Aβ-targeting therapies underwent a long “unsuccessful” phase, often casting doubt on the underlying amyloid cascade hypothesis.<sup>35</sup><sup>,</sup><sup>36</sup> This optimization track finally converged on the recent breakthrough in anti-AD therapies with FDA approvals of anti-Aβ immunization therapies for lecanemab and donanemab.<sup>33</sup><sup>,</sup><sup>34</sup><sup>,</sup><sup>37</sup><sup>,</sup><sup>39</sup><sup>,</sup><sup>40</sup><sup>,</sup><sup>41</sup><sup>,</sup><sup>42</sup><sup>,</sup><sup>43</sup> Both show marked, near complete clearance of Aβ plaques in a drug dose-dependent manner, accompanied by a moderate slowing of cognitive deterioration.<sup>33</sup><sup>,</sup><sup>34</sup><sup>,</sup><sup>40</sup><sup>,</sup><sup>41</sup> In the phase 3 randomized, placebo-controlled CLARITY AD trial, anti-Aβ immunotherapy using lecanemab significantly reduced Aβ plaques, improved biomarker levels, and slowed cognitive decline by 27% in patients with early AD (Figures 1 and 2).<sup>41</sup> Lecanemab received first accelerated and subsequently full FDA approval in June 2023.",
+              "status": "supported",
+              "validation": "explicit_candidate_field_passage",
+              "citations": [
+                {
+                  "url": "https://www.cell.com/cell/fulltext/S0092-8674(25)01368-6",
+                  "excerpt": "Therapeutic strategies targeting Aβ, including anti-Aβ immunization, have been intensively pursued to inhibit the initiation of the AD pathogenic process.<sup>5</sup><sup>,</sup><sup>14</sup><sup>,</sup><sup>32</sup><sup>,</sup><sup>33</sup><sup>,</sup><sup>34</sup><sup>,</sup><sup>35</sup><sup>,</sup><sup>36</sup><sup>,</sup><sup>37</sup><sup>,</sup><sup>38</sup> Aβ-targeting therapies underwent a long “unsuccessful” phase, often casting doubt on the underlying amyloid cascade hypothesis.<sup>35</sup><sup>,</sup><sup>36</sup> This optimization track finally converged on the recent breakthrough in anti-AD therapies with FDA approvals of anti-Aβ immunization therapies for lecanemab and donanemab.<sup>33</sup><sup>,</sup><sup>34</sup><sup>,</sup><sup>37</sup><sup>,</sup><sup>39</sup><sup>,</sup><sup>40</sup><sup>,</sup><sup>41</sup><sup>,</sup><sup>42</sup><sup>,</sup><sup>43</sup> Both show marked, near complete clearance of Aβ plaques in a drug dose-dependent manner, accompanied by a moderate slowing of cognitive deterioration.<sup>33</sup><sup>,</sup><sup>34</sup><sup>,</sup><sup>40</sup><sup>,</sup><sup>41</sup> In the phase 3 randomized, placebo-controlled CLARITY AD trial, anti-Aβ immunotherapy using lecanemab significantly reduced Aβ plaques, improved biomarker levels, and slowed cognitive decline by 27% in patients with early AD (Figures 1 and 2).<sup>41</sup> Lecanemab received first accelerated and subsequently full FDA approval in June 2023.",
+                  "published_date": "2025-12-24T00:00:00.000Z"
+                }
+              ]
+            },
+            "safety": {
+              "value": "Donanemab binds to N-terminal truncated form of β-amyloid and aids plaque removal through microglial-mediated phagocytosis.<sup>11</sup> In the phase 2 TRAILBLAZER-ALZ trial of donanemab vs placebo, the primary outcome was met, as measured by the integrated Alzheimer Disease Rating Scale (iADRS), an integrated assessment of cognition and daily function.<sup>9</sup> Adverse events of interest included amyloid-related imaging abnormalities and infusion-related reactions.<sup>9</sup> To confirm and expand results from TRAILBLAZER-ALZ, we report results from TRAILBLAZER-ALZ 2, a global phase 3 randomized clinical trial that assessed donanemab efficacy and adverse events in a larger group of participants with low/medium tau pathology (the population studied in the phase 2 trial) and in a combined population including those with high tau pathology, a population hypothesized to be more difficult to treat due to more advanced disease.",
+              "status": "supported",
+              "validation": "field_grounded_source_passage_recovery",
+              "citations": [
+                {
+                  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10352931/",
+                  "excerpt": "Donanemab binds to N-terminal truncated form of β-amyloid and aids plaque removal through microglial-mediated phagocytosis.<sup>11</sup> In the phase 2 TRAILBLAZER-ALZ trial of donanemab vs placebo, the primary outcome was met, as measured by the integrated Alzheimer Disease Rating Scale (iADRS), an integrated assessment of cognition and daily function.<sup>9</sup> Adverse events of interest included amyloid-related imaging abnormalities and infusion-related reactions.<sup>9</sup> To confirm and expand results from TRAILBLAZER-ALZ, we report results from TRAILBLAZER-ALZ 2, a global phase 3 randomized clinical trial that assessed donanemab efficacy and adverse events in a larger group of participants with low/medium tau pathology (the population studied in the phase 2 trial) and in a combined population including those with high tau pathology, a population hypothesized to be more difficult to treat due to more advanced disease.",
+                  "published_date": "2023-07-17T00:00:00.000Z"
+                }
+              ]
+            },
+            "differentiation": {
+              "value": "Therapeutic strategies targeting Aβ, including anti-Aβ immunization, have been intensively pursued to inhibit the initiation of the AD pathogenic process.<sup>5</sup><sup>,</sup><sup>14</sup><sup>,</sup><sup>32</sup><sup>,</sup><sup>33</sup><sup>,</sup><sup>34</sup><sup>,</sup><sup>35</sup><sup>,</sup><sup>36</sup><sup>,</sup><sup>37</sup><sup>,</sup><sup>38</sup> Aβ-targeting therapies underwent a long “unsuccessful” phase, often casting doubt on the underlying amyloid cascade hypothesis.<sup>35</sup><sup>,</sup><sup>36</sup> This optimization track finally converged on the recent breakthrough in anti-AD therapies with FDA approvals of anti-Aβ immunization therapies for lecanemab and donanemab.<sup>33</sup><sup>,</sup><sup>34</sup><sup>,</sup><sup>37</sup><sup>,</sup><sup>39</sup><sup>,</sup><sup>40</sup><sup>,</sup><sup>41</sup><sup>,</sup><sup>42</sup><sup>,</sup><sup>43</sup> Both show marked, near complete clearance of Aβ plaques in a drug dose-dependent manner, accompanied by a moderate slowing of cognitive deterioration.<sup>33</sup><sup>,</sup><sup>34</sup><sup>,</sup><sup>40</sup><sup>,</sup><sup>41</sup> In the phase 3 randomized, placebo-controlled CLARITY AD trial, anti-Aβ immunotherapy using lecanemab significantly reduced Aβ plaques, improved biomarker levels, and slowed cognitive decline by 27% in patients with early AD (Figures 1 and 2).<sup>41</sup> Lecanemab received first accelerated and subsequently full FDA approval in June 2023.",
+              "status": "supported",
+              "validation": "explicit_candidate_field_passage",
+              "citations": [
+                {
+                  "url": "https://www.cell.com/cell/fulltext/S0092-8674(25)01368-6",
+                  "excerpt": "Therapeutic strategies targeting Aβ, including anti-Aβ immunization, have been intensively pursued to inhibit the initiation of the AD pathogenic process.<sup>5</sup><sup>,</sup><sup>14</sup><sup>,</sup><sup>32</sup><sup>,</sup><sup>33</sup><sup>,</sup><sup>34</sup><sup>,</sup><sup>35</sup><sup>,</sup><sup>36</sup><sup>,</sup><sup>37</sup><sup>,</sup><sup>38</sup> Aβ-targeting therapies underwent a long “unsuccessful” phase, often casting doubt on the underlying amyloid cascade hypothesis.<sup>35</sup><sup>,</sup><sup>36</sup> This optimization track finally converged on the recent breakthrough in anti-AD therapies with FDA approvals of anti-Aβ immunization therapies for lecanemab and donanemab.<sup>33</sup><sup>,</sup><sup>34</sup><sup>,</sup><sup>37</sup><sup>,</sup><sup>39</sup><sup>,</sup><sup>40</sup><sup>,</sup><sup>41</sup><sup>,</sup><sup>42</sup><sup>,</sup><sup>43</sup> Both show marked, near complete clearance of Aβ plaques in a drug dose-dependent manner, accompanied by a moderate slowing of cognitive deterioration.<sup>33</sup><sup>,</sup><sup>34</sup><sup>,</sup><sup>40</sup><sup>,</sup><sup>41</sup> In the phase 3 randomized, placebo-controlled CLARITY AD trial, anti-Aβ immunotherapy using lecanemab significantly reduced Aβ plaques, improved biomarker levels, and slowed cognitive decline by 27% in patients with early AD (Figures 1 and 2).<sup>41</sup> Lecanemab received first accelerated and subsequently full FDA approval in June 2023.",
+                  "published_date": "2025-12-24T00:00:00.000Z"
+                }
+              ]
+            },
+            "milestones": {
+              "value": null,
+              "status": "not_retrieved",
+              "validation": "no_validated_evidence",
+              "citations": []
+            },
+            "trial_context": {
+              "value": "Donanemab binds to N-terminal truncated form of β-amyloid and aids plaque removal through microglial-mediated phagocytosis.<sup>11</sup> In the phase 2 TRAILBLAZER-ALZ trial of donanemab vs placebo, the primary outcome was met, as measured by the integrated Alzheimer Disease Rating Scale (iADRS), an integrated assessment of cognition and daily function.<sup>9</sup> Adverse events of interest included amyloid-related imaging abnormalities and infusion-related reactions.<sup>9</sup> To confirm and expand results from TRAILBLAZER-ALZ, we report results from TRAILBLAZER-ALZ 2, a global phase 3 randomized clinical trial that assessed donanemab efficacy and adverse events in a larger group of participants with low/medium tau pathology (the population studied in the phase 2 trial) and in a combined population including those with high tau pathology, a population hypothesized to be more difficult to treat due to more advanced disease.",
+              "status": "supported",
+              "validation": "field_grounded_source_passage_recovery",
+              "citations": [
+                {
+                  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10352931/",
+                  "excerpt": "Donanemab binds to N-terminal truncated form of β-amyloid and aids plaque removal through microglial-mediated phagocytosis.<sup>11</sup> In the phase 2 TRAILBLAZER-ALZ trial of donanemab vs placebo, the primary outcome was met, as measured by the integrated Alzheimer Disease Rating Scale (iADRS), an integrated assessment of cognition and daily function.<sup>9</sup> Adverse events of interest included amyloid-related imaging abnormalities and infusion-related reactions.<sup>9</sup> To confirm and expand results from TRAILBLAZER-ALZ, we report results from TRAILBLAZER-ALZ 2, a global phase 3 randomized clinical trial that assessed donanemab efficacy and adverse events in a larger group of participants with low/medium tau pathology (the population studied in the phase 2 trial) and in a combined population including those with high tau pathology, a population hypothesized to be more difficult to treat due to more advanced disease.",
+                  "published_date": "2023-07-17T00:00:00.000Z"
+                }
+              ]
+            },
+            "administration": {
+              "value": "Donanemab binds to N-terminal truncated form of β-amyloid and aids plaque removal through microglial-mediated phagocytosis.<sup>11</sup> In the phase 2 TRAILBLAZER-ALZ trial of donanemab vs placebo, the primary outcome was met, as measured by the integrated Alzheimer Disease Rating Scale (iADRS), an integrated assessment of cognition and daily function.<sup>9</sup> Adverse events of interest included amyloid-related imaging abnormalities and infusion-related reactions.<sup>9</sup> To confirm and expand results from TRAILBLAZER-ALZ, we report results from TRAILBLAZER-ALZ 2, a global phase 3 randomized clinical trial that assessed donanemab efficacy and adverse events in a larger group of participants with low/medium tau pathology (the population studied in the phase 2 trial) and in a combined population including those with high tau pathology, a population hypothesized to be more difficult to treat due to more advanced disease.",
+              "status": "supported",
+              "validation": "explicit_candidate_field_passage",
+              "citations": [
+                {
+                  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10352931/",
+                  "excerpt": "Donanemab binds to N-terminal truncated form of β-amyloid and aids plaque removal through microglial-mediated phagocytosis.<sup>11</sup> In the phase 2 TRAILBLAZER-ALZ trial of donanemab vs placebo, the primary outcome was met, as measured by the integrated Alzheimer Disease Rating Scale (iADRS), an integrated assessment of cognition and daily function.<sup>9</sup> Adverse events of interest included amyloid-related imaging abnormalities and infusion-related reactions.<sup>9</sup> To confirm and expand results from TRAILBLAZER-ALZ, we report results from TRAILBLAZER-ALZ 2, a global phase 3 randomized clinical trial that assessed donanemab efficacy and adverse events in a larger group of participants with low/medium tau pathology (the population studied in the phase 2 trial) and in a combined population including those with high tau pathology, a population hypothesized to be more difficult to treat due to more advanced disease.",
+                  "published_date": "2023-07-17T00:00:00.000Z"
+                }
+              ]
+            },
+            "latest_development": {
+              "value": "For decades, therapeutic options remained limited to symptomatic interventions that could modestly and temporarily ameliorate cognitive decline without addressing underlying disease processes.6 Cholinesterase inhibitors and memantine, while useful for memory and alertness, never prevent progression.7,8 The landscape began shifting dramatically in recent years, however, with the emergence of disease-modifying therapies targeting amyloid-β pathology.9 The controversial 2021 accelerated approval of aducanumab,10 followed by the 2023 traditional FDA approval of lecanemab, and the 2024 approval of donanemab, marked watershed moments suggesting that pharmacological modification of AD progression might finally be achievable.11–14 Yet these advances have ignited fierce debates about clinical meaningfulness, cost-effectiveness, safety profiles, and equitable access—debates that reflect both genuine scientific uncertainty and the profound stakes involved.8",
+              "status": "supported",
+              "validation": "explicit_candidate_field_passage",
+              "citations": [
+                {
+                  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13615854/",
+                  "excerpt": "For decades, therapeutic options remained limited to symptomatic interventions that could modestly and temporarily ameliorate cognitive decline without addressing underlying disease processes.6 Cholinesterase inhibitors and memantine, while useful for memory and alertness, never prevent progression.7,8 The landscape began shifting dramatically in recent years, however, with the emergence of disease-modifying therapies targeting amyloid-β pathology.9 The controversial 2021 accelerated approval of aducanumab,10 followed by the 2023 traditional FDA approval of lecanemab, and the 2024 approval of donanemab, marked watershed moments suggesting that pharmacological modification of AD progression might finally be achievable.11–14 Yet these advances have ignited fierce debates about clinical meaningfulness, cost-effectiveness, safety profiles, and equitable access—debates that reflect both genuine scientific uncertainty and the profound stakes involved.8",
+                  "published_date": "2026-09-22T00:00:00.000Z"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "candidate": "Remternetug",
+          "fields": {
+            "company": {
+              "value": "Clinical trial · NCT06653153 · 2024-515656-20-00 · U1111-1311-9148 · Phase 3 · Active, not recruiting · 1,400 participants (target) · Eli Lilly and Company · A Study of Remternetug Versus Placebo in Early Alzheimer's Disease Participants at Risk for Cognitive and Functional Decline",
+              "status": "supported",
+              "validation": "explicit_candidate_field_passage",
+              "citations": [
+                {
+                  "url": "https://clinicaltrials.gov/study/NCT06653153",
+                  "excerpt": "Clinical trial · NCT06653153 · 2024-515656-20-00 · U1111-1311-9148 · Phase 3 · Active, not recruiting · 1,400 participants (target) · Eli Lilly and Company · A Study of Remternetug Versus Placebo in Early Alzheimer's Disease Participants at Risk for Cognitive and Functional Decline",
+                  "published_date": "2026-11-23T00:00:00.000Z"
+                }
+              ]
+            },
+            "mechanism": {
+              "value": "The registered record for TRAILRUNNER-ALZ 1 (ClinicalTrials.gov, NCT05463731), Eli Lilly's phase 3 study of the anti-amyloid antibody remternetug in early symptomatic Alzheimer's disease, now lists the study as completed, with an actual completion date of 12 May 2026.",
+              "status": "supported",
+              "validation": "explicit_candidate_field_passage",
+              "citations": [
+                {
+                  "url": "https://dementias.today/story/registry-logs-completion-of-phase-3-trial-of-injected-amyloid-antibody-y0903",
+                  "excerpt": "The registered record for TRAILRUNNER-ALZ 1 (ClinicalTrials.gov, NCT05463731), Eli Lilly's phase 3 study of the anti-amyloid antibody remternetug in early symptomatic Alzheimer's disease, now lists the study as completed, with an actual completion date of 12 May 2026.",
+                  "published_date": "2026-08-09T22:59:26.000Z"
+                }
+              ]
+            },
+            "phase": {
+              "value": "Clinical trial · NCT06653153 · 2024-515656-20-00 · U1111-1311-9148 · Phase 3 · Active, not recruiting · 1,400 participants (target) · Eli Lilly and Company · A Study of Remternetug Versus Placebo in Early Alzheimer's Disease Participants at Risk for Cognitive and Functional Decline",
+              "status": "supported",
+              "validation": "verbatim_candidate_passage_and_field_grounding",
+              "citations": [
+                {
+                  "url": "https://clinicaltrials.gov/study/NCT06653153",
+                  "excerpt": "Clinical trial · NCT06653153 · 2024-515656-20-00 · U1111-1311-9148 · Phase 3 · Active, not recruiting · 1,400 participants (target) · Eli Lilly and Company · A Study of Remternetug Versus Placebo in Early Alzheimer's Disease Participants at Risk for Cognitive and Functional Decline",
+                  "published_date": "2026-11-23T00:00:00.000Z"
+                }
+              ]
+            },
+            "efficacy": {
+              "value": null,
+              "status": "not_retrieved",
+              "validation": "no_validated_evidence",
+              "citations": []
+            },
+            "safety": {
+              "value": "Dabora noted that remternetug also demonstrated an absence of immunogenicity, with no anti-drug antibodies observed, supporting its favorable tolerability profile.",
+              "status": "supported",
+              "validation": "explicit_candidate_field_passage",
+              "citations": [
+                {
+                  "url": "https://www.psychiatrictimes.com/view/updates-on-remternetug-for-alzheimer-disease",
+                  "excerpt": "Dabora noted that remternetug also demonstrated an absence of immunogenicity, with no anti-drug antibodies observed, supporting its favorable tolerability profile.",
+                  "published_date": "2026-04-15T14:00:00.000Z"
+                }
+              ]
+            },
+            "differentiation": {
+              "value": "A key differentiator from currently approved amyloid-targeting therapies is its subcutaneous route of administration, which eliminates the need for infusion center visits and avoids infusion-related reactions. Dabora noted that remternetug also demonstrated an absence of immunogenicity, with no anti-drug antibodies observed, supporting its favorable tolerability profile.",
+              "status": "supported",
+              "validation": "verbatim_candidate_passage_and_field_grounding",
+              "citations": [
+                {
+                  "url": "https://www.psychiatrictimes.com/view/updates-on-remternetug-for-alzheimer-disease",
+                  "excerpt": "A key differentiator from currently approved amyloid-targeting therapies is its subcutaneous route of administration, which eliminates the need for infusion center visits and avoids infusion-related reactions. Dabora noted that remternetug also demonstrated an absence of immunogenicity, with no anti-drug antibodies observed, supporting its favorable tolerability profile.",
+                  "published_date": "2026-04-15T14:00:00.000Z"
+                }
+              ]
+            },
+            "milestones": {
+              "value": "This prompted the sponsor to initiate another Phase III trial termed TRAILRUNNER-ALZ3, which started in 2024 and is evaluating the effects of remternetug on cognition in early AD patients, with completion expected in 2030.",
+              "status": "supported",
+              "validation": "explicit_candidate_field_passage",
+              "citations": [
+                {
+                  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13290110/",
+                  "excerpt": "This prompted the sponsor to initiate another Phase III trial termed TRAILRUNNER-ALZ3, which started in 2024 and is evaluating the effects of remternetug on cognition in early AD patients, with completion expected in 2030.",
+                  "published_date": "2025-08-08T00:00:00.000Z"
+                }
+              ]
+            },
+            "trial_context": {
+              "value": "Clinical trial · NCT06653153 · 2024-515656-20-00 · U1111-1311-9148 · Phase 3 · Active, not recruiting · 1,400 participants (target) · Eli Lilly and Company · A Study of Remternetug Versus Placebo in Early Alzheimer's Disease Participants at Risk for Cognitive and Functional Decline",
+              "status": "supported",
+              "validation": "explicit_candidate_field_passage",
+              "citations": [
+                {
+                  "url": "https://clinicaltrials.gov/study/NCT06653153",
+                  "excerpt": "Clinical trial · NCT06653153 · 2024-515656-20-00 · U1111-1311-9148 · Phase 3 · Active, not recruiting · 1,400 participants (target) · Eli Lilly and Company · A Study of Remternetug Versus Placebo in Early Alzheimer's Disease Participants at Risk for Cognitive and Functional Decline",
+                  "published_date": "2026-11-23T00:00:00.000Z"
+                }
+              ]
+            },
+            "administration": {
+              "value": "The public record for TRAILRUNNER-ALZ 1 now lists Eli Lilly's subcutaneous antibody remternetug as a completed phase 3 study, but the home-injection findings behind the current interest exist so far only as conference material, and no results are published.",
+              "status": "supported",
+              "validation": "explicit_candidate_field_passage",
+              "citations": [
+                {
+                  "url": "https://dementias.today/story/registry-logs-completion-of-phase-3-trial-of-injected-amyloid-antibody-y0903",
+                  "excerpt": "The public record for TRAILRUNNER-ALZ 1 now lists Eli Lilly's subcutaneous antibody remternetug as a completed phase 3 study, but the home-injection findings behind the current interest exist so far only as conference material, and no results are published.",
+                  "published_date": "2026-08-09T22:59:26.000Z"
+                }
+              ]
+            },
+            "latest_development": {
+              "value": "The registered record for TRAILRUNNER-ALZ 1 (ClinicalTrials.gov, NCT05463731), Eli Lilly's phase 3 study of the anti-amyloid antibody remternetug in early symptomatic Alzheimer's disease, now lists the study as completed, with an actual completion date of 12 May 2026.",
+              "status": "supported",
+              "validation": "field_grounded_source_passage_recovery",
+              "citations": [
+                {
+                  "url": "https://dementias.today/story/registry-logs-completion-of-phase-3-trial-of-injected-amyloid-antibody-y0903",
+                  "excerpt": "The registered record for TRAILRUNNER-ALZ 1 (ClinicalTrials.gov, NCT05463731), Eli Lilly's phase 3 study of the anti-amyloid antibody remternetug in early symptomatic Alzheimer's disease, now lists the study as completed, with an actual completion date of 12 May 2026.",
+                  "published_date": "2026-08-09T22:59:26.000Z"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "candidate": "Bepranemab",
+          "fields": {
+            "company": {
+              "value": "Recent developments led to FDA-approved anti-Aβ immunization therapies (lecanemab and donanemab), while emerging data indicate early signs of biological halting based on tau PET measured slowing of tau pathology for tau-immunization (bepranemab, E2814) and antisense oligonucleotide (ASO)-based therapy (BIIB080).",
+              "status": "supported",
+              "validation": "explicit_candidate_field_passage",
+              "citations": [
+                {
+                  "url": "https://www.cell.com/cell/fulltext/S0092-8674(25)01368-6",
+                  "excerpt": "Recent developments led to FDA-approved anti-Aβ immunization therapies (lecanemab and donanemab), while emerging data indicate early signs of biological halting based on tau PET measured slowing of tau pathology for tau-immunization (bepranemab, E2814) and antisense oligonucleotide (ASO)-based therapy (BIIB080).",
+                  "published_date": "2025-12-24T00:00:00.000Z"
+                }
+              ]
+            },
+            "mechanism": {
+              "value": "Bepranemab is a recombinant, humanised, full-length immunoglobulin G4 monoclonal antibody binding to a mid-region tau epitope. We assessed safety, tolerability and pharmacokinetics of bepranemab in participants with PSP.",
+              "status": "supported",
+              "validation": "verbatim_candidate_passage_and_field_grounding",
+              "citations": [
+                {
+                  "url": "https://neurologyopen.bmj.com/content/8/1/e001396",
+                  "excerpt": "Bepranemab is a recombinant, humanised, full-length immunoglobulin G4 monoclonal antibody binding to a mid-region tau epitope. We assessed safety, tolerability and pharmacokinetics of bepranemab in participants with PSP.",
+                  "published_date": "2026-02-26T00:00:00.000Z"
+                }
+              ]
+            },
+            "phase": {
+              "value": "UCB Biopharma plans a phase II trial in Alzheimer's disease (Early stage disease) (IV) in first half of 2027 - 26 Feb 2026 Bepranemab - UCB Biopharma receives Fast Track designation for Alzheimer's disease [IV,Infusion] in USA - 01 Aug 2025 UCB Biopharma completes a phase-II clinical trials in Alzheimer's disease in US, Belgium, Canada, France, Germany, Italy, Netherlands, Poland, Spain and the UK (IV) (NCT04867616)",
+              "status": "supported",
+              "validation": "verbatim_candidate_passage_and_field_grounding",
+              "citations": [
+                {
+                  "url": "https://adisinsight.springer.com/drugs/800051515?code=77445aa1-32a7-482f-be80-d1d8874b85ed&error=cookies_not_supported",
+                  "excerpt": "UCB Biopharma plans a phase II trial in Alzheimer's disease (Early stage disease) (IV) in first half of 2027 - 26 Feb 2026 Bepranemab - UCB Biopharma receives Fast Track designation for Alzheimer's disease [IV,Infusion] in USA - 01 Aug 2025 UCB Biopharma completes a phase-II clinical trials in Alzheimer's disease in US, Belgium, Canada, France, Germany, Italy, Netherlands, Poland, Spain and the UK (IV) (NCT04867616)",
+                  "published_date": "2026-08-10T00:00:00.000Z"
+                }
+              ]
+            },
+            "efficacy": {
+              "value": "In these latest trials, passive tau immunotherapy with bepranemab now successfully slowed tau pathology progression (tau PET; slowing tau accumulation by 33%–58% versus placebo after 80 weeks of treatment) and cognitive decline (Alzheimer's disease assessment scale-cognitive subscale 14-item version [ADAS-Cog14]; reduced by 21%–25% versus placebo) as secondary endpoints (TOGETHER-trial n = 466; Alzforum).<sup>98</sup><sup>,</sup><sup>99</sup><sup>,</sup><sup>100</sup><sup>,</sup><sup>101</sup> Although primary endpoints were not met in the whole study population, this trial now shows biological slowing of tau pathology (tau PET) associated with significant, moderate cognitive benefit (ADAS-Cog14) for tau-directed trials (Figures 1 and 2).",
+              "status": "supported",
+              "validation": "explicit_candidate_field_passage",
+              "citations": [
+                {
+                  "url": "https://www.cell.com/cell/fulltext/S0092-8674(25)01368-6",
+                  "excerpt": "In these latest trials, passive tau immunotherapy with bepranemab now successfully slowed tau pathology progression (tau PET; slowing tau accumulation by 33%–58% versus placebo after 80 weeks of treatment) and cognitive decline (Alzheimer's disease assessment scale-cognitive subscale 14-item version [ADAS-Cog14]; reduced by 21%–25% versus placebo) as secondary endpoints (TOGETHER-trial n = 466; Alzforum).<sup>98</sup><sup>,</sup><sup>99</sup><sup>,</sup><sup>100</sup><sup>,</sup><sup>101</sup> Although primary endpoints were not met in the whole study population, this trial now shows biological slowing of tau pathology (tau PET) associated with significant, moderate cognitive benefit (ADAS-Cog14) for tau-directed trials (Figures 1 and 2).",
+                  "published_date": "2025-12-24T00:00:00.000Z"
+                }
+              ]
+            },
+            "safety": {
+              "value": "Bepranemab had an acceptable safety profile and was generally well tolerated. Brain haemorrhagic and inflammatory changes were similar between placebo and bepranemab treatment arms. Incidence of Treatment Emergent Adverse Events (TEAEs), drug-related TEAEs, and TEAEs leading to dropout were comparable between the treatment arms. Most reported TEAEs were infections and infestations (placebo 50.3% / bepranemab 50.2%), nervous system disorders (placebo 40.1% / bepranemab 35.2%) and musculoskeletal disorders (placebo 26.8% / bepranemab 28.3%).",
+              "status": "supported",
+              "validation": "verbatim_candidate_passage_and_field_grounding",
+              "citations": [
+                {
+                  "url": "https://www.ucb.com/newsroom/press-releases/article/ucb-presents-encouraging-data-on-bepranemab-in-early-alzheimer-s-disease-in-phase-2a-study-at-ctad-2024",
+                  "excerpt": "Bepranemab had an acceptable safety profile and was generally well tolerated. Brain haemorrhagic and inflammatory changes were similar between placebo and bepranemab treatment arms. Incidence of Treatment Emergent Adverse Events (TEAEs), drug-related TEAEs, and TEAEs leading to dropout were comparable between the treatment arms. Most reported TEAEs were infections and infestations (placebo 50.3% / bepranemab 50.2%), nervous system disorders (placebo 40.1% / bepranemab 35.2%) and musculoskeletal disorders (placebo 26.8% / bepranemab 28.3%).",
+                  "published_date": "2024-10-31T00:00:00.000Z"
+                }
+              ]
+            },
+            "differentiation": {
+              "value": "In these latest trials, passive tau immunotherapy with bepranemab now successfully slowed tau pathology progression (tau PET; slowing tau accumulation by 33%–58% versus placebo after 80 weeks of treatment) and cognitive decline (Alzheimer's disease assessment scale-cognitive subscale 14-item version [ADAS-Cog14]; reduced by 21%–25% versus placebo) as secondary endpoints (TOGETHER-trial n = 466; Alzforum).<sup>98</sup><sup>,</sup><sup>99</sup><sup>,</sup><sup>100</sup><sup>,</sup><sup>101</sup> Although primary endpoints were not met in the whole study population, this trial now shows biological slowing of tau pathology (tau PET) associated with significant, moderate cognitive benefit (ADAS-Cog14) for tau-directed trials (Figures 1 and 2).",
+              "status": "supported",
+              "validation": "explicit_candidate_field_passage",
+              "citations": [
+                {
+                  "url": "https://www.cell.com/cell/fulltext/S0092-8674(25)01368-6",
+                  "excerpt": "In these latest trials, passive tau immunotherapy with bepranemab now successfully slowed tau pathology progression (tau PET; slowing tau accumulation by 33%–58% versus placebo after 80 weeks of treatment) and cognitive decline (Alzheimer's disease assessment scale-cognitive subscale 14-item version [ADAS-Cog14]; reduced by 21%–25% versus placebo) as secondary endpoints (TOGETHER-trial n = 466; Alzforum).<sup>98</sup><sup>,</sup><sup>99</sup><sup>,</sup><sup>100</sup><sup>,</sup><sup>101</sup> Although primary endpoints were not met in the whole study population, this trial now shows biological slowing of tau pathology (tau PET) associated with significant, moderate cognitive benefit (ADAS-Cog14) for tau-directed trials (Figures 1 and 2).",
+                  "published_date": "2025-12-24T00:00:00.000Z"
+                }
+              ]
+            },
+            "milestones": {
+              "value": null,
+              "status": "not_retrieved",
+              "validation": "no_validated_evidence",
+              "citations": []
+            },
+            "trial_context": {
+              "value": "Participants (aged 50–80 years) received bepranemab (45 mg/kg or 90 mg/kg, intravenously every 4 weeks) or placebo over an 80‐week treatment period. Participants received [ 18 F] Genentech tau probe 1 (GTP1) and underwent positron emission tomography (PET) imaging at Baseline, Week 56, and Week 80. Eligibility criteria included prodromal–mild AD (National Institute on Aging and the Alzheimer's Association 2018 Stage 3/4); cerebral amyloid beta presence (PET or cerebrospinal fluid); global Clinical Dementia Rating (CDR) score of 0.5; CDR‐Memory Box score ≥0.5.",
+              "status": "supported",
+              "validation": "verbatim_candidate_passage_and_field_grounding",
+              "citations": [
+                {
+                  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12739807/",
+                  "excerpt": "Participants (aged 50–80 years) received bepranemab (45 mg/kg or 90 mg/kg, intravenously every 4 weeks) or placebo over an 80‐week treatment period. Participants received [ 18 F] Genentech tau probe 1 (GTP1) and underwent positron emission tomography (PET) imaging at Baseline, Week 56, and Week 80. Eligibility criteria included prodromal–mild AD (National Institute on Aging and the Alzheimer's Association 2018 Stage 3/4); cerebral amyloid beta presence (PET or cerebrospinal fluid); global Clinical Dementia Rating (CDR) score of 0.5; CDR‐Memory Box score ≥0.5.",
+                  "published_date": "2025-12-25T00:00:00.000Z"
+                }
+              ]
+            },
+            "administration": {
+              "value": "Participants were randomised 3:1 to receive intravenous bepranemab (90 mg/kg) or placebo every 4 weeks for 52 weeks. Primary endpoint: incidence of treatment-emergent adverse events (TEAEs) from baseline to last visit.",
+              "status": "supported",
+              "validation": "verbatim_candidate_passage_and_field_grounding",
+              "citations": [
+                {
+                  "url": "https://neurologyopen.bmj.com/content/8/1/e001396",
+                  "excerpt": "Participants were randomised 3:1 to receive intravenous bepranemab (90 mg/kg) or placebo every 4 weeks for 52 weeks. Primary endpoint: incidence of treatment-emergent adverse events (TEAEs) from baseline to last visit.",
+                  "published_date": "2026-02-26T00:00:00.000Z"
+                }
+              ]
+            },
+            "latest_development": {
+              "value": "Bepranemab advancing to a Phase 2 study in H1 2027.",
+              "status": "supported",
+              "validation": "field_grounded_source_passage_recovery",
+              "citations": [
+                {
+                  "url": "https://www.ucb.com/newsroom/press-releases/article/ucb-delivers-strong-results-raises-2026-guidance-and-positions-for-next-growth-phase",
+                  "excerpt": "Bepranemab advancing to a Phase 2 study in H1 2027.",
+                  "published_date": "2026-07-30T00:00:00.000Z"
+                }
+              ]
+            }
+          }
+        },
+        {
+          "candidate": "BIIB080",
+          "fields": {
+            "company": {
+              "value": "(Nasdaq: BIIB) today announced compelling topline results from the Phase 2 CELIA study evaluating diranersen (BIIB080), an investigational antisense oligonucleotide (ASO) therapy targeting tau, in individuals with early Alzheimer’s disease.",
+              "status": "supported",
+              "validation": "field_grounded_source_passage_recovery",
+              "citations": [
+                {
+                  "url": "https://investors.biogen.com/news-releases/news-release-details/topline-results-phase-2-celia-study-diranersen-biib080-first",
+                  "excerpt": "(Nasdaq: BIIB) today announced compelling topline results from the Phase 2 CELIA study evaluating diranersen (BIIB080), an investigational antisense oligonucleotide (ASO) therapy targeting tau, in individuals with early Alzheimer’s disease.",
+                  "published_date": "2026-05-14T10:59:37.000Z"
+                }
+              ]
+            },
+            "mechanism": {
+              "value": "BIIB080 (Biogen), acts through a novel mechanism involving an anti-sense oligonucleotide (ASO) that binds to tau pre-mRNA and mRNA, leading to the alteration of protein synthesis and function 15.",
+              "status": "supported",
+              "validation": "explicit_candidate_field_passage",
+              "citations": [
+                {
+                  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13290110/",
+                  "excerpt": "BIIB080 (Biogen), acts through a novel mechanism involving an anti-sense oligonucleotide (ASO) that binds to tau pre-mRNA and mRNA, leading to the alteration of protein synthesis and function 15.",
+                  "published_date": "2025-08-08T00:00:00.000Z"
+                }
+              ]
+            },
+            "phase": {
+              "value": "Clinical trial · NCT05399888 · 2022-501644-15-01 · Phase 2 · Active, not recruiting · 416 participants (actual) · Biogen · A Randomized, Double-Blind, Placebo-Controlled, Parallel-Group Study to Assess the Efficacy, Safety, and Tolerability of BIIB080 in Subjects With Mild Cognitive Impairment Due to Alzheimer's Disease or Mild Alzheimer's Disease Dementia",
+              "status": "supported",
+              "validation": "explicit_candidate_field_passage",
+              "citations": [
+                {
+                  "url": "https://clinicaltrials.gov/study/NCT05399888",
+                  "excerpt": "Clinical trial · NCT05399888 · 2022-501644-15-01 · Phase 2 · Active, not recruiting · 416 participants (actual) · Biogen · A Randomized, Double-Blind, Placebo-Controlled, Parallel-Group Study to Assess the Efficacy, Safety, and Tolerability of BIIB080 in Subjects With Mild Cognitive Impairment Due to Alzheimer's Disease or Mild Alzheimer's Disease Dementia",
+                  "published_date": "2026-06-30T00:00:00.000Z"
+                }
+              ]
+            },
+            "efficacy": {
+              "value": "Tau PET showed reduced tau accumulation in BIIB080 versus placebo arms at week 25 (n = 13), and at 100 weeks versus baseline across all regions assessed in the BIIB080 arm (n = 12).<sup>95</sup><sup>,</sup><sup>96</sup> The result in the BIIB080 arm was associated with suggested favorable trends in cognitive outcomes<sup>95</sup><sup>,</sup><sup>96</sup> (Alzforum ADPD 2023, CTAD 2023<sup>97</sup>); BIIB080 was fast-tracked by the FDA in April 2025.",
+              "status": "supported",
+              "validation": "explicit_candidate_field_passage",
+              "citations": [
+                {
+                  "url": "https://www.cell.com/cell/fulltext/S0092-8674(25)01368-6",
+                  "excerpt": "Tau PET showed reduced tau accumulation in BIIB080 versus placebo arms at week 25 (n = 13), and at 100 weeks versus baseline across all regions assessed in the BIIB080 arm (n = 12).<sup>95</sup><sup>,</sup><sup>96</sup> The result in the BIIB080 arm was associated with suggested favorable trends in cognitive outcomes<sup>95</sup><sup>,</sup><sup>96</sup> (Alzforum ADPD 2023, CTAD 2023<sup>97</sup>); BIIB080 was fast-tracked by the FDA in April 2025.",
+                  "published_date": "2025-12-24T00:00:00.000Z"
+                }
+              ]
+            },
+            "safety": {
+              "value": "Clinical trial · NCT05399888 · 2022-501644-15-01 · Phase 2 · Active, not recruiting · 416 participants (actual) · Biogen · A Randomized, Double-Blind, Placebo-Controlled, Parallel-Group Study to Assess the Efficacy, Safety, and Tolerability of BIIB080 in Subjects With Mild Cognitive Impairment Due to Alzheimer's Disease or Mild Alzheimer's Disease Dementia",
+              "status": "supported",
+              "validation": "explicit_candidate_field_passage",
+              "citations": [
+                {
+                  "url": "https://clinicaltrials.gov/study/NCT05399888",
+                  "excerpt": "Clinical trial · NCT05399888 · 2022-501644-15-01 · Phase 2 · Active, not recruiting · 416 participants (actual) · Biogen · A Randomized, Double-Blind, Placebo-Controlled, Parallel-Group Study to Assess the Efficacy, Safety, and Tolerability of BIIB080 in Subjects With Mild Cognitive Impairment Due to Alzheimer's Disease or Mild Alzheimer's Disease Dementia",
+                  "published_date": "2026-06-30T00:00:00.000Z"
+                }
+              ]
+            },
+            "differentiation": {
+              "value": "Tau PET showed reduced tau accumulation in BIIB080 versus placebo arms at week 25 (n = 13), and at 100 weeks versus baseline across all regions assessed in the BIIB080 arm (n = 12).<sup>95</sup><sup>,</sup><sup>96</sup> The result in the BIIB080 arm was associated with suggested favorable trends in cognitive outcomes<sup>95</sup><sup>,</sup><sup>96</sup> (Alzforum ADPD 2023, CTAD 2023<sup>97</sup>); BIIB080 was fast-tracked by the FDA in April 2025.",
+              "status": "supported",
+              "validation": "explicit_candidate_field_passage",
+              "citations": [
+                {
+                  "url": "https://www.cell.com/cell/fulltext/S0092-8674(25)01368-6",
+                  "excerpt": "Tau PET showed reduced tau accumulation in BIIB080 versus placebo arms at week 25 (n = 13), and at 100 weeks versus baseline across all regions assessed in the BIIB080 arm (n = 12).<sup>95</sup><sup>,</sup><sup>96</sup> The result in the BIIB080 arm was associated with suggested favorable trends in cognitive outcomes<sup>95</sup><sup>,</sup><sup>96</sup> (Alzforum ADPD 2023, CTAD 2023<sup>97</sup>); BIIB080 was fast-tracked by the FDA in April 2025.",
+                  "published_date": "2025-12-24T00:00:00.000Z"
+                }
+              ]
+            },
+            "milestones": {
+              "value": null,
+              "status": "not_retrieved",
+              "validation": "no_validated_evidence",
+              "citations": []
+            },
+            "trial_context": {
+              "value": "Tau PET showed reduced tau accumulation in BIIB080 versus placebo arms at week 25 (n = 13), and at 100 weeks versus baseline across all regions assessed in the BIIB080 arm (n = 12).<sup>95</sup><sup>,</sup><sup>96</sup> The result in the BIIB080 arm was associated with suggested favorable trends in cognitive outcomes<sup>95</sup><sup>,</sup><sup>96</sup> (Alzforum ADPD 2023, CTAD 2023<sup>97</sup>); BIIB080 was fast-tracked by the FDA in April 2025.",
+              "status": "supported",
+              "validation": "explicit_candidate_field_passage",
+              "citations": [
+                {
+                  "url": "https://www.cell.com/cell/fulltext/S0092-8674(25)01368-6",
+                  "excerpt": "Tau PET showed reduced tau accumulation in BIIB080 versus placebo arms at week 25 (n = 13), and at 100 weeks versus baseline across all regions assessed in the BIIB080 arm (n = 12).<sup>95</sup><sup>,</sup><sup>96</sup> The result in the BIIB080 arm was associated with suggested favorable trends in cognitive outcomes<sup>95</sup><sup>,</sup><sup>96</sup> (Alzforum ADPD 2023, CTAD 2023<sup>97</sup>); BIIB080 was fast-tracked by the FDA in April 2025.",
+                  "published_date": "2025-12-24T00:00:00.000Z"
+                }
+              ]
+            },
+            "administration": {
+              "value": "# A Study to Learn About the Safety of Diranersen (BIIB080) Injections and Whether They Can Improve Symptoms of Participants With Mild Cognitive Impairment Due to Alzheimer's Disease (AD) or Mild AD Dementia Between 50 to 80 Years of Age (CELIA) (Clinical trial, NCT05399888)",
+              "status": "supported",
+              "validation": "explicit_candidate_field_passage",
+              "citations": [
+                {
+                  "url": "https://clinicaltrials.gov/study/NCT05399888",
+                  "excerpt": "# A Study to Learn About the Safety of Diranersen (BIIB080) Injections and Whether They Can Improve Symptoms of Participants With Mild Cognitive Impairment Due to Alzheimer's Disease (AD) or Mild AD Dementia Between 50 to 80 Years of Age (CELIA) (Clinical trial, NCT05399888)",
+                  "published_date": "2026-06-30T00:00:00.000Z"
+                }
+              ]
+            },
+            "latest_development": {
+              "value": "NEW YORK, Nov. 18, 2026 /PRNewswire/ -- Today at the Clinical Trials on Alzheimer's Disease (CTAD) conference in Boston, Biogen presented new data from the Phase 2 CELIA study of diranersen (BIIB080), an investigational therapy designed to reduce the production of tau in people with early Alzheimer's disease. The new data, which suggest diranersen's clinical benefit may grow with longer treatment, build on results presented in July, when the drug produced strong reductions in tau and signals of slowed cognitive decline, despite missing its primary endpoint.",
+              "status": "supported",
+              "validation": "verbatim_candidate_passage_and_field_grounding",
+              "citations": [
+                {
+                  "url": "https://trialendpoints.com/press-releases/new-diranersen-data-at-ctad-mark-continued-progress-toward-combination-therapies-for-alzheimer-s-says-the-addf-20261118dc01457",
+                  "excerpt": "NEW YORK, Nov. 18, 2026 /PRNewswire/ -- Today at the Clinical Trials on Alzheimer's Disease (CTAD) conference in Boston, Biogen presented new data from the Phase 2 CELIA study of diranersen (BIIB080), an investigational therapy designed to reduce the production of tau in people with early Alzheimer's disease. The new data, which suggest diranersen's clinical benefit may grow with longer treatment, build on results presented in July, when the drug produced strong reductions in tau and signals of slowed cognitive decline, despite missing its primary endpoint.",
+                  "published_date": "2026-11-18T16:36:00.000Z"
+                }
+              ]
+            }
+          }
+        }
+      ],
+      "actionable_findings": [
+        {
+          "headline": "Lecanemab",
+          "detail": "Therapeutic strategies targeting Aβ, including anti-Aβ immunization, have been intensively pursued to inhibit the initiation of the AD pathogenic process.<sup>5</sup><sup>,</sup><sup>14</sup><sup>,</sup><sup>32</sup><sup>,</sup><sup>33</sup><sup>,</sup><sup>34</sup><sup>,</sup><sup>35</sup><sup>,</sup><sup>36</sup><sup>,</sup><sup>37</sup><sup>,</sup><sup>38</sup> Aβ-targeting therapies underwent a long “unsuccessful” phase, often casting doubt on the underlying amyloid cascade hypothesis.<sup>35</sup><sup>,</sup><sup>36</sup> This optimization track finally converged on the recent breakthrough in anti-AD therapies with FDA approvals of anti-Aβ immunization therapies for lecanemab and donanemab.<sup>33</sup><sup>,</sup><sup>34</sup><sup>,</sup><sup>37</sup><sup>,</sup><sup>39</sup><sup>,</sup><sup>40</sup><sup>,</sup><sup>41</sup><sup>,</sup><sup>42</sup><sup>,</sup><sup>43</sup> Both show marked, near complete clearance of Aβ plaques in a drug dose-dependent manner, accompanied by a moderate slowing of cognitive deterioration.<sup>33</sup><sup>,</sup><sup>34</sup><sup>,</sup><sup>40</sup><sup>,</sup><sup>41</sup> In the phase 3 randomized, placebo-controlled CLARITY AD trial, anti-Aβ immunotherapy using lecanemab significantly reduced Aβ plaques, improved biomarker levels, and slowed cognitive decline by 27% in patients with early AD (Figures 1 and 2).<sup>41</sup> Lecanemab received first accelerated and subsequently full FDA approval in June 2023.",
+          "evidence_type": "Retrieved evidence; source classification in library",
+          "strategic_question": "Suggested investigation: your team can verify current program status and trial comparability before developing a strategic interpretation."
+        },
+        {
+          "headline": "Donanemab",
+          "detail": "Therapeutic strategies targeting Aβ, including anti-Aβ immunization, have been intensively pursued to inhibit the initiation of the AD pathogenic process.<sup>5</sup><sup>,</sup><sup>14</sup><sup>,</sup><sup>32</sup><sup>,</sup><sup>33</sup><sup>,</sup><sup>34</sup><sup>,</sup><sup>35</sup><sup>,</sup><sup>36</sup><sup>,</sup><sup>37</sup><sup>,</sup><sup>38</sup> Aβ-targeting therapies underwent a long “unsuccessful” phase, often casting doubt on the underlying amyloid cascade hypothesis.<sup>35</sup><sup>,</sup><sup>36</sup> This optimization track finally converged on the recent breakthrough in anti-AD therapies with FDA approvals of anti-Aβ immunization therapies for lecanemab and donanemab.<sup>33</sup><sup>,</sup><sup>34</sup><sup>,</sup><sup>37</sup><sup>,</sup><sup>39</sup><sup>,</sup><sup>40</sup><sup>,</sup><sup>41</sup><sup>,</sup><sup>42</sup><sup>,</sup><sup>43</sup> Both show marked, near complete clearance of Aβ plaques in a drug dose-dependent manner, accompanied by a moderate slowing of cognitive deterioration.<sup>33</sup><sup>,</sup><sup>34</sup><sup>,</sup><sup>40</sup><sup>,</sup><sup>41</sup> In the phase 3 randomized, placebo-controlled CLARITY AD trial, anti-Aβ immunotherapy using lecanemab significantly reduced Aβ plaques, improved biomarker levels, and slowed cognitive decline by 27% in patients with early AD (Figures 1 and 2).<sup>41</sup> Lecanemab received first accelerated and subsequently full FDA approval in June 2023.",
+          "evidence_type": "Retrieved evidence; source classification in library",
+          "strategic_question": "Suggested investigation: your team can verify current program status and trial comparability before developing a strategic interpretation."
+        },
+        {
+          "headline": "Remternetug",
+          "detail": "Clinical trial · NCT06653153 · 2024-515656-20-00 · U1111-1311-9148 · Phase 3 · Active, not recruiting · 1,400 participants (target) · Eli Lilly and Company · A Study of Remternetug Versus Placebo in Early Alzheimer's Disease Participants at Risk for Cognitive and Functional Decline",
+          "evidence_type": "Retrieved evidence; source classification in library",
+          "strategic_question": "Suggested investigation: your team can verify current program status and trial comparability before developing a strategic interpretation."
+        },
+        {
+          "headline": "Bepranemab",
+          "detail": "In these latest trials, passive tau immunotherapy with bepranemab now successfully slowed tau pathology progression (tau PET; slowing tau accumulation by 33%–58% versus placebo after 80 weeks of treatment) and cognitive decline (Alzheimer's disease assessment scale-cognitive subscale 14-item version [ADAS-Cog14]; reduced by 21%–25% versus placebo) as secondary endpoints (TOGETHER-trial n = 466; Alzforum).<sup>98</sup><sup>,</sup><sup>99</sup><sup>,</sup><sup>100</sup><sup>,</sup><sup>101</sup> Although primary endpoints were not met in the whole study population, this trial now shows biological slowing of tau pathology (tau PET) associated with significant, moderate cognitive benefit (ADAS-Cog14) for tau-directed trials (Figures 1 and 2).",
+          "evidence_type": "Retrieved evidence; source classification in library",
+          "strategic_question": "Suggested investigation: your team can verify current program status and trial comparability before developing a strategic interpretation."
+        },
+        {
+          "headline": "BIIB080",
+          "detail": "Tau PET showed reduced tau accumulation in BIIB080 versus placebo arms at week 25 (n = 13), and at 100 weeks versus baseline across all regions assessed in the BIIB080 arm (n = 12).<sup>95</sup><sup>,</sup><sup>96</sup> The result in the BIIB080 arm was associated with suggested favorable trends in cognitive outcomes<sup>95</sup><sup>,</sup><sup>96</sup> (Alzforum ADPD 2023, CTAD 2023<sup>97</sup>); BIIB080 was fast-tracked by the FDA in April 2025.",
+          "evidence_type": "Retrieved evidence; source classification in library",
+          "strategic_question": "Suggested investigation: your team can verify current program status and trial comparability before developing a strategic interpretation."
+        }
+      ]
+    },
+    "grounding": [
+      {
+        "field": "competitive_landscape[0].company",
+        "citations": [
+          {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13615854/",
+            "excerpt": "For decades, therapeutic options remained limited to symptomatic interventions that could modestly and temporarily ameliorate cognitive decline without addressing underlying disease processes.6 Cholinesterase inhibitors and memantine, while useful for memory and alertness, never prevent progression.7,8 The landscape began shifting dramatically in recent years, however, with the emergence of disease-modifying therapies targeting amyloid-β pathology.9 The controversial 2021 accelerated approval of aducanumab,10 followed by the 2023 traditional FDA approval of lecanemab, and the 2024 approval of donanemab, marked watershed moments suggesting that pharmacological modification of AD progression might finally be achievable.11–14 Yet these advances have ignited fierce debates about clinical meaningfulness, cost-effectiveness, safety profiles, and equitable access—debates that reflect both genuine scientific uncertainty and the profound stakes involved.8",
+            "published_date": "2026-09-22T00:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "field": "competitive_landscape[0].mechanism",
+        "citations": [
+          {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13615854/",
+            "excerpt": "Critically, it is increasingly recognized that small soluble Aβ oligomers, rather than monomeric or fibrillar Aβ species, may represent the principal neurotoxic species in Alzheimer’s disease.36 These soluble aggregates disrupt synaptic function through multiple mechanisms, including interference with long-term potentiation, induction of calcium dyshomeostasis through interactions with glutamate receptors (particularly N-methyl-D-aspartate [NMDA] and metabotropic glutamate receptor 5 [mGluR5]), mitochondrial dysfunction, and promotion of oxidative stress.37–39 The recognition that soluble species drive toxicity has influenced therapeutic development, with newer antibodies like lecanemab designed to preferentially target protofibrils rather than monomers or fibrillar deposits.40",
+            "published_date": "2026-09-22T00:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "field": "competitive_landscape[0].phase",
+        "citations": [
+          {
+            "url": "https://www.cell.com/cell/fulltext/S0092-8674(25)01368-6",
+            "excerpt": "Therapeutic strategies targeting Aβ, including anti-Aβ immunization, have been intensively pursued to inhibit the initiation of the AD pathogenic process.<sup>5</sup><sup>,</sup><sup>14</sup><sup>,</sup><sup>32</sup><sup>,</sup><sup>33</sup><sup>,</sup><sup>34</sup><sup>,</sup><sup>35</sup><sup>,</sup><sup>36</sup><sup>,</sup><sup>37</sup><sup>,</sup><sup>38</sup> Aβ-targeting therapies underwent a long “unsuccessful” phase, often casting doubt on the underlying amyloid cascade hypothesis.<sup>35</sup><sup>,</sup><sup>36</sup> This optimization track finally converged on the recent breakthrough in anti-AD therapies with FDA approvals of anti-Aβ immunization therapies for lecanemab and donanemab.<sup>33</sup><sup>,</sup><sup>34</sup><sup>,</sup><sup>37</sup><sup>,</sup><sup>39</sup><sup>,</sup><sup>40</sup><sup>,</sup><sup>41</sup><sup>,</sup><sup>42</sup><sup>,</sup><sup>43</sup> Both show marked, near complete clearance of Aβ plaques in a drug dose-dependent manner, accompanied by a moderate slowing of cognitive deterioration.<sup>33</sup><sup>,</sup><sup>34</sup><sup>,</sup><sup>40</sup><sup>,</sup><sup>41</sup> In the phase 3 randomized, placebo-controlled CLARITY AD trial, anti-Aβ immunotherapy using lecanemab significantly reduced Aβ plaques, improved biomarker levels, and slowed cognitive decline by 27% in patients with early AD (Figures 1 and 2).<sup>41</sup> Lecanemab received first accelerated and subsequently full FDA approval in June 2023.",
+            "published_date": "2025-12-24T00:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "field": "competitive_landscape[0].efficacy",
+        "citations": [
+          {
+            "url": "https://www.cell.com/cell/fulltext/S0092-8674(25)01368-6",
+            "excerpt": "Therapeutic strategies targeting Aβ, including anti-Aβ immunization, have been intensively pursued to inhibit the initiation of the AD pathogenic process.<sup>5</sup><sup>,</sup><sup>14</sup><sup>,</sup><sup>32</sup><sup>,</sup><sup>33</sup><sup>,</sup><sup>34</sup><sup>,</sup><sup>35</sup><sup>,</sup><sup>36</sup><sup>,</sup><sup>37</sup><sup>,</sup><sup>38</sup> Aβ-targeting therapies underwent a long “unsuccessful” phase, often casting doubt on the underlying amyloid cascade hypothesis.<sup>35</sup><sup>,</sup><sup>36</sup> This optimization track finally converged on the recent breakthrough in anti-AD therapies with FDA approvals of anti-Aβ immunization therapies for lecanemab and donanemab.<sup>33</sup><sup>,</sup><sup>34</sup><sup>,</sup><sup>37</sup><sup>,</sup><sup>39</sup><sup>,</sup><sup>40</sup><sup>,</sup><sup>41</sup><sup>,</sup><sup>42</sup><sup>,</sup><sup>43</sup> Both show marked, near complete clearance of Aβ plaques in a drug dose-dependent manner, accompanied by a moderate slowing of cognitive deterioration.<sup>33</sup><sup>,</sup><sup>34</sup><sup>,</sup><sup>40</sup><sup>,</sup><sup>41</sup> In the phase 3 randomized, placebo-controlled CLARITY AD trial, anti-Aβ immunotherapy using lecanemab significantly reduced Aβ plaques, improved biomarker levels, and slowed cognitive decline by 27% in patients with early AD (Figures 1 and 2).<sup>41</sup> Lecanemab received first accelerated and subsequently full FDA approval in June 2023.",
+            "published_date": "2025-12-24T00:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "field": "competitive_landscape[0].safety",
+        "citations": [
+          {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13290110/",
+            "excerpt": "The two anti-Aβ mABs that have recently received regulatory approval, namely lecanemab and donanemab are increasingly being deployed in daily clinical practice to treat patients at early stages of AD However, because they have modest therapeutic efficacy overall (i.e., 27-29% slowing of cognitive decline in aggregate), and because of their risk to induce ARIAs and other adverse events, additional therapeutic agents with higher efficacy and better safety profiles are currently being developed and tested in AD patients.",
+            "published_date": "2025-08-08T00:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "field": "competitive_landscape[0].differentiation",
+        "citations": [
+          {
+            "url": "https://www.cell.com/cell/fulltext/S0092-8674(25)01368-6",
+            "excerpt": "Therapeutic strategies targeting Aβ, including anti-Aβ immunization, have been intensively pursued to inhibit the initiation of the AD pathogenic process.<sup>5</sup><sup>,</sup><sup>14</sup><sup>,</sup><sup>32</sup><sup>,</sup><sup>33</sup><sup>,</sup><sup>34</sup><sup>,</sup><sup>35</sup><sup>,</sup><sup>36</sup><sup>,</sup><sup>37</sup><sup>,</sup><sup>38</sup> Aβ-targeting therapies underwent a long “unsuccessful” phase, often casting doubt on the underlying amyloid cascade hypothesis.<sup>35</sup><sup>,</sup><sup>36</sup> This optimization track finally converged on the recent breakthrough in anti-AD therapies with FDA approvals of anti-Aβ immunization therapies for lecanemab and donanemab.<sup>33</sup><sup>,</sup><sup>34</sup><sup>,</sup><sup>37</sup><sup>,</sup><sup>39</sup><sup>,</sup><sup>40</sup><sup>,</sup><sup>41</sup><sup>,</sup><sup>42</sup><sup>,</sup><sup>43</sup> Both show marked, near complete clearance of Aβ plaques in a drug dose-dependent manner, accompanied by a moderate slowing of cognitive deterioration.<sup>33</sup><sup>,</sup><sup>34</sup><sup>,</sup><sup>40</sup><sup>,</sup><sup>41</sup> In the phase 3 randomized, placebo-controlled CLARITY AD trial, anti-Aβ immunotherapy using lecanemab significantly reduced Aβ plaques, improved biomarker levels, and slowed cognitive decline by 27% in patients with early AD (Figures 1 and 2).<sup>41</sup> Lecanemab received first accelerated and subsequently full FDA approval in June 2023.",
+            "published_date": "2025-12-24T00:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "field": "competitive_landscape[0].trial_context",
+        "citations": [
+          {
+            "url": "https://www.cell.com/cell/fulltext/S0092-8674(25)01368-6",
+            "excerpt": "Therapeutic strategies targeting Aβ, including anti-Aβ immunization, have been intensively pursued to inhibit the initiation of the AD pathogenic process.<sup>5</sup><sup>,</sup><sup>14</sup><sup>,</sup><sup>32</sup><sup>,</sup><sup>33</sup><sup>,</sup><sup>34</sup><sup>,</sup><sup>35</sup><sup>,</sup><sup>36</sup><sup>,</sup><sup>37</sup><sup>,</sup><sup>38</sup> Aβ-targeting therapies underwent a long “unsuccessful” phase, often casting doubt on the underlying amyloid cascade hypothesis.<sup>35</sup><sup>,</sup><sup>36</sup> This optimization track finally converged on the recent breakthrough in anti-AD therapies with FDA approvals of anti-Aβ immunization therapies for lecanemab and donanemab.<sup>33</sup><sup>,</sup><sup>34</sup><sup>,</sup><sup>37</sup><sup>,</sup><sup>39</sup><sup>,</sup><sup>40</sup><sup>,</sup><sup>41</sup><sup>,</sup><sup>42</sup><sup>,</sup><sup>43</sup> Both show marked, near complete clearance of Aβ plaques in a drug dose-dependent manner, accompanied by a moderate slowing of cognitive deterioration.<sup>33</sup><sup>,</sup><sup>34</sup><sup>,</sup><sup>40</sup><sup>,</sup><sup>41</sup> In the phase 3 randomized, placebo-controlled CLARITY AD trial, anti-Aβ immunotherapy using lecanemab significantly reduced Aβ plaques, improved biomarker levels, and slowed cognitive decline by 27% in patients with early AD (Figures 1 and 2).<sup>41</sup> Lecanemab received first accelerated and subsequently full FDA approval in June 2023.",
+            "published_date": "2025-12-24T00:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "field": "competitive_landscape[0].administration",
+        "citations": [
+          {
+            "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9d1ff786-e577-410a-a273-c4d7d0e4e975",
+            "excerpt": "Lecanemab-irmb is a clear to very opalescent, colorless to pale yellow solution, available as: Intravenous Infusion Injection: 500 mg/5 mL (100 mg/mL) in a single-dose vial Injection: 200 mg/2 mL (100 mg/mL) in a single-dose vial Subcutaneous Injection Injection: 250 mg/1.25 mL (200 mg/mL) in a single-dose prefilled LEQEMBI IQLIK ® autoinjector Injection: 360 mg/1.8 mL (200 mg/mL) in a single-dose prefilled LEQEMBI IQLIK ® autoinjector Intravenous Infusion Injection: 500 mg/5 mL (100 mg/mL) in a single-dose vial ( 3 ) Injection: 200 mg/2 mL (100 mg/mL) in a single-dose vial ( 3 ) Subcutaneous Injection Injection: 250 mg/1.25 mL (200 mg/mL) in a single-dose prefilled LEQEMBI IQLIK ® autoinjector ( 3 ) Injection: 360 mg/1.8 mL (200 mg/mL) in a single-dose prefilled LEQEMBI IQLIK ® autoinjector ( 3 )",
+            "published_date": "2026-07-21T00:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "field": "competitive_landscape[0].latest_development",
+        "citations": [
+          {
+            "url": "https://investors.biogen.com/news-releases/news-release-details/clarity-ad-csf-substudy-findings-lecanemab-treatment-and",
+            "excerpt": "### Lecanemab showed favorable results on clinical assessment scores at 18 months, including among individuals with early Alzheimer’s disease (AD) who were α-synuclein positive, a subgroup associated with higher amyloid burden and faster clinical decline",
+            "published_date": "2026-11-19T18:35:29.000Z"
+          }
+        ]
+      },
+      {
+        "field": "actionable_findings[0]",
+        "citations": [
+          {
+            "url": "https://www.cell.com/cell/fulltext/S0092-8674(25)01368-6",
+            "excerpt": "Therapeutic strategies targeting Aβ, including anti-Aβ immunization, have been intensively pursued to inhibit the initiation of the AD pathogenic process.<sup>5</sup><sup>,</sup><sup>14</sup><sup>,</sup><sup>32</sup><sup>,</sup><sup>33</sup><sup>,</sup><sup>34</sup><sup>,</sup><sup>35</sup><sup>,</sup><sup>36</sup><sup>,</sup><sup>37</sup><sup>,</sup><sup>38</sup> Aβ-targeting therapies underwent a long “unsuccessful” phase, often casting doubt on the underlying amyloid cascade hypothesis.<sup>35</sup><sup>,</sup><sup>36</sup> This optimization track finally converged on the recent breakthrough in anti-AD therapies with FDA approvals of anti-Aβ immunization therapies for lecanemab and donanemab.<sup>33</sup><sup>,</sup><sup>34</sup><sup>,</sup><sup>37</sup><sup>,</sup><sup>39</sup><sup>,</sup><sup>40</sup><sup>,</sup><sup>41</sup><sup>,</sup><sup>42</sup><sup>,</sup><sup>43</sup> Both show marked, near complete clearance of Aβ plaques in a drug dose-dependent manner, accompanied by a moderate slowing of cognitive deterioration.<sup>33</sup><sup>,</sup><sup>34</sup><sup>,</sup><sup>40</sup><sup>,</sup><sup>41</sup> In the phase 3 randomized, placebo-controlled CLARITY AD trial, anti-Aβ immunotherapy using lecanemab significantly reduced Aβ plaques, improved biomarker levels, and slowed cognitive decline by 27% in patients with early AD (Figures 1 and 2).<sup>41</sup> Lecanemab received first accelerated and subsequently full FDA approval in June 2023.",
+            "published_date": "2025-12-24T00:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "field": "competitive_landscape[1].company",
+        "citations": [
+          {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13615854/",
+            "excerpt": "For decades, therapeutic options remained limited to symptomatic interventions that could modestly and temporarily ameliorate cognitive decline without addressing underlying disease processes.6 Cholinesterase inhibitors and memantine, while useful for memory and alertness, never prevent progression.7,8 The landscape began shifting dramatically in recent years, however, with the emergence of disease-modifying therapies targeting amyloid-β pathology.9 The controversial 2021 accelerated approval of aducanumab,10 followed by the 2023 traditional FDA approval of lecanemab, and the 2024 approval of donanemab, marked watershed moments suggesting that pharmacological modification of AD progression might finally be achievable.11–14 Yet these advances have ignited fierce debates about clinical meaningfulness, cost-effectiveness, safety profiles, and equitable access—debates that reflect both genuine scientific uncertainty and the profound stakes involved.8",
+            "published_date": "2026-09-22T00:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "field": "competitive_landscape[1].mechanism",
+        "citations": [
+          {
+            "url": "https://www.cell.com/cell/fulltext/S0092-8674(25)01368-6",
+            "excerpt": "This included the testing of multiple antibodies targeting different Aβ epitopes (various N-terminal or mid-region epitopes), and with different affinities for smaller to larger aggregates (including, non-exhaustively, bapineuzumab, solanezumab, crenezumab, gantenerumab, aducanumab, lecanemab, and donanemab),<sup>33</sup><sup>,</sup><sup>34</sup><sup>,</sup><sup>44</sup><sup>,</sup><sup>45</sup><sup>,</sup><sup>48</sup> on a path toward increasing insights into antibody mode of action (MoA) and more effective trials (Figure 2 and comprehensively reviewed in Boxer et al.",
+            "published_date": "2025-12-24T00:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "field": "competitive_landscape[1].phase",
+        "citations": [
+          {
+            "url": "https://clinicaltrials.gov/study/NCT05026866",
+            "excerpt": "A Donanemab (LY3002813) Study in Participants With Preclinical Alzheimer's Disease (TRAILBLAZER-ALZ 3) (Clinical trial, NCT05026866) Clinical trial · NCT05026866 · Phase 3 · Active, not recruiting · 2,996 participants (target) · Eli Lilly and Company · A Study of Donanemab Versus Placebo in Participants at Risk for Cognitive and Functional Decline of Alzheimer's Disease",
+            "published_date": "2026-01-21T00:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "field": "competitive_landscape[1].efficacy",
+        "citations": [
+          {
+            "url": "https://www.cell.com/cell/fulltext/S0092-8674(25)01368-6",
+            "excerpt": "Therapeutic strategies targeting Aβ, including anti-Aβ immunization, have been intensively pursued to inhibit the initiation of the AD pathogenic process.<sup>5</sup><sup>,</sup><sup>14</sup><sup>,</sup><sup>32</sup><sup>,</sup><sup>33</sup><sup>,</sup><sup>34</sup><sup>,</sup><sup>35</sup><sup>,</sup><sup>36</sup><sup>,</sup><sup>37</sup><sup>,</sup><sup>38</sup> Aβ-targeting therapies underwent a long “unsuccessful” phase, often casting doubt on the underlying amyloid cascade hypothesis.<sup>35</sup><sup>,</sup><sup>36</sup> This optimization track finally converged on the recent breakthrough in anti-AD therapies with FDA approvals of anti-Aβ immunization therapies for lecanemab and donanemab.<sup>33</sup><sup>,</sup><sup>34</sup><sup>,</sup><sup>37</sup><sup>,</sup><sup>39</sup><sup>,</sup><sup>40</sup><sup>,</sup><sup>41</sup><sup>,</sup><sup>42</sup><sup>,</sup><sup>43</sup> Both show marked, near complete clearance of Aβ plaques in a drug dose-dependent manner, accompanied by a moderate slowing of cognitive deterioration.<sup>33</sup><sup>,</sup><sup>34</sup><sup>,</sup><sup>40</sup><sup>,</sup><sup>41</sup> In the phase 3 randomized, placebo-controlled CLARITY AD trial, anti-Aβ immunotherapy using lecanemab significantly reduced Aβ plaques, improved biomarker levels, and slowed cognitive decline by 27% in patients with early AD (Figures 1 and 2).<sup>41</sup> Lecanemab received first accelerated and subsequently full FDA approval in June 2023.",
+            "published_date": "2025-12-24T00:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "field": "competitive_landscape[1].safety",
+        "citations": [
+          {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10352931/",
+            "excerpt": "Donanemab binds to N-terminal truncated form of β-amyloid and aids plaque removal through microglial-mediated phagocytosis.<sup>11</sup> In the phase 2 TRAILBLAZER-ALZ trial of donanemab vs placebo, the primary outcome was met, as measured by the integrated Alzheimer Disease Rating Scale (iADRS), an integrated assessment of cognition and daily function.<sup>9</sup> Adverse events of interest included amyloid-related imaging abnormalities and infusion-related reactions.<sup>9</sup> To confirm and expand results from TRAILBLAZER-ALZ, we report results from TRAILBLAZER-ALZ 2, a global phase 3 randomized clinical trial that assessed donanemab efficacy and adverse events in a larger group of participants with low/medium tau pathology (the population studied in the phase 2 trial) and in a combined population including those with high tau pathology, a population hypothesized to be more difficult to treat due to more advanced disease.",
+            "published_date": "2023-07-17T00:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "field": "competitive_landscape[1].differentiation",
+        "citations": [
+          {
+            "url": "https://www.cell.com/cell/fulltext/S0092-8674(25)01368-6",
+            "excerpt": "Therapeutic strategies targeting Aβ, including anti-Aβ immunization, have been intensively pursued to inhibit the initiation of the AD pathogenic process.<sup>5</sup><sup>,</sup><sup>14</sup><sup>,</sup><sup>32</sup><sup>,</sup><sup>33</sup><sup>,</sup><sup>34</sup><sup>,</sup><sup>35</sup><sup>,</sup><sup>36</sup><sup>,</sup><sup>37</sup><sup>,</sup><sup>38</sup> Aβ-targeting therapies underwent a long “unsuccessful” phase, often casting doubt on the underlying amyloid cascade hypothesis.<sup>35</sup><sup>,</sup><sup>36</sup> This optimization track finally converged on the recent breakthrough in anti-AD therapies with FDA approvals of anti-Aβ immunization therapies for lecanemab and donanemab.<sup>33</sup><sup>,</sup><sup>34</sup><sup>,</sup><sup>37</sup><sup>,</sup><sup>39</sup><sup>,</sup><sup>40</sup><sup>,</sup><sup>41</sup><sup>,</sup><sup>42</sup><sup>,</sup><sup>43</sup> Both show marked, near complete clearance of Aβ plaques in a drug dose-dependent manner, accompanied by a moderate slowing of cognitive deterioration.<sup>33</sup><sup>,</sup><sup>34</sup><sup>,</sup><sup>40</sup><sup>,</sup><sup>41</sup> In the phase 3 randomized, placebo-controlled CLARITY AD trial, anti-Aβ immunotherapy using lecanemab significantly reduced Aβ plaques, improved biomarker levels, and slowed cognitive decline by 27% in patients with early AD (Figures 1 and 2).<sup>41</sup> Lecanemab received first accelerated and subsequently full FDA approval in June 2023.",
+            "published_date": "2025-12-24T00:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "field": "competitive_landscape[1].trial_context",
+        "citations": [
+          {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10352931/",
+            "excerpt": "Donanemab binds to N-terminal truncated form of β-amyloid and aids plaque removal through microglial-mediated phagocytosis.<sup>11</sup> In the phase 2 TRAILBLAZER-ALZ trial of donanemab vs placebo, the primary outcome was met, as measured by the integrated Alzheimer Disease Rating Scale (iADRS), an integrated assessment of cognition and daily function.<sup>9</sup> Adverse events of interest included amyloid-related imaging abnormalities and infusion-related reactions.<sup>9</sup> To confirm and expand results from TRAILBLAZER-ALZ, we report results from TRAILBLAZER-ALZ 2, a global phase 3 randomized clinical trial that assessed donanemab efficacy and adverse events in a larger group of participants with low/medium tau pathology (the population studied in the phase 2 trial) and in a combined population including those with high tau pathology, a population hypothesized to be more difficult to treat due to more advanced disease.",
+            "published_date": "2023-07-17T00:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "field": "competitive_landscape[1].administration",
+        "citations": [
+          {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10352931/",
+            "excerpt": "Donanemab binds to N-terminal truncated form of β-amyloid and aids plaque removal through microglial-mediated phagocytosis.<sup>11</sup> In the phase 2 TRAILBLAZER-ALZ trial of donanemab vs placebo, the primary outcome was met, as measured by the integrated Alzheimer Disease Rating Scale (iADRS), an integrated assessment of cognition and daily function.<sup>9</sup> Adverse events of interest included amyloid-related imaging abnormalities and infusion-related reactions.<sup>9</sup> To confirm and expand results from TRAILBLAZER-ALZ, we report results from TRAILBLAZER-ALZ 2, a global phase 3 randomized clinical trial that assessed donanemab efficacy and adverse events in a larger group of participants with low/medium tau pathology (the population studied in the phase 2 trial) and in a combined population including those with high tau pathology, a population hypothesized to be more difficult to treat due to more advanced disease.",
+            "published_date": "2023-07-17T00:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "field": "competitive_landscape[1].latest_development",
+        "citations": [
+          {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13615854/",
+            "excerpt": "For decades, therapeutic options remained limited to symptomatic interventions that could modestly and temporarily ameliorate cognitive decline without addressing underlying disease processes.6 Cholinesterase inhibitors and memantine, while useful for memory and alertness, never prevent progression.7,8 The landscape began shifting dramatically in recent years, however, with the emergence of disease-modifying therapies targeting amyloid-β pathology.9 The controversial 2021 accelerated approval of aducanumab,10 followed by the 2023 traditional FDA approval of lecanemab, and the 2024 approval of donanemab, marked watershed moments suggesting that pharmacological modification of AD progression might finally be achievable.11–14 Yet these advances have ignited fierce debates about clinical meaningfulness, cost-effectiveness, safety profiles, and equitable access—debates that reflect both genuine scientific uncertainty and the profound stakes involved.8",
+            "published_date": "2026-09-22T00:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "field": "actionable_findings[1]",
+        "citations": [
+          {
+            "url": "https://www.cell.com/cell/fulltext/S0092-8674(25)01368-6",
+            "excerpt": "Therapeutic strategies targeting Aβ, including anti-Aβ immunization, have been intensively pursued to inhibit the initiation of the AD pathogenic process.<sup>5</sup><sup>,</sup><sup>14</sup><sup>,</sup><sup>32</sup><sup>,</sup><sup>33</sup><sup>,</sup><sup>34</sup><sup>,</sup><sup>35</sup><sup>,</sup><sup>36</sup><sup>,</sup><sup>37</sup><sup>,</sup><sup>38</sup> Aβ-targeting therapies underwent a long “unsuccessful” phase, often casting doubt on the underlying amyloid cascade hypothesis.<sup>35</sup><sup>,</sup><sup>36</sup> This optimization track finally converged on the recent breakthrough in anti-AD therapies with FDA approvals of anti-Aβ immunization therapies for lecanemab and donanemab.<sup>33</sup><sup>,</sup><sup>34</sup><sup>,</sup><sup>37</sup><sup>,</sup><sup>39</sup><sup>,</sup><sup>40</sup><sup>,</sup><sup>41</sup><sup>,</sup><sup>42</sup><sup>,</sup><sup>43</sup> Both show marked, near complete clearance of Aβ plaques in a drug dose-dependent manner, accompanied by a moderate slowing of cognitive deterioration.<sup>33</sup><sup>,</sup><sup>34</sup><sup>,</sup><sup>40</sup><sup>,</sup><sup>41</sup> In the phase 3 randomized, placebo-controlled CLARITY AD trial, anti-Aβ immunotherapy using lecanemab significantly reduced Aβ plaques, improved biomarker levels, and slowed cognitive decline by 27% in patients with early AD (Figures 1 and 2).<sup>41</sup> Lecanemab received first accelerated and subsequently full FDA approval in June 2023.",
+            "published_date": "2025-12-24T00:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "field": "competitive_landscape[2].company",
+        "citations": [
+          {
+            "url": "https://clinicaltrials.gov/study/NCT06653153",
+            "excerpt": "Clinical trial · NCT06653153 · 2024-515656-20-00 · U1111-1311-9148 · Phase 3 · Active, not recruiting · 1,400 participants (target) · Eli Lilly and Company · A Study of Remternetug Versus Placebo in Early Alzheimer's Disease Participants at Risk for Cognitive and Functional Decline",
+            "published_date": "2026-11-23T00:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "field": "competitive_landscape[2].mechanism",
+        "citations": [
+          {
+            "url": "https://dementias.today/story/registry-logs-completion-of-phase-3-trial-of-injected-amyloid-antibody-y0903",
+            "excerpt": "The registered record for TRAILRUNNER-ALZ 1 (ClinicalTrials.gov, NCT05463731), Eli Lilly's phase 3 study of the anti-amyloid antibody remternetug in early symptomatic Alzheimer's disease, now lists the study as completed, with an actual completion date of 12 May 2026.",
+            "published_date": "2026-08-09T22:59:26.000Z"
+          }
+        ]
+      },
+      {
+        "field": "competitive_landscape[2].phase",
+        "citations": [
+          {
+            "url": "https://clinicaltrials.gov/study/NCT06653153",
+            "excerpt": "Clinical trial · NCT06653153 · 2024-515656-20-00 · U1111-1311-9148 · Phase 3 · Active, not recruiting · 1,400 participants (target) · Eli Lilly and Company · A Study of Remternetug Versus Placebo in Early Alzheimer's Disease Participants at Risk for Cognitive and Functional Decline",
+            "published_date": "2026-11-23T00:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "field": "competitive_landscape[2].safety",
+        "citations": [
+          {
+            "url": "https://www.psychiatrictimes.com/view/updates-on-remternetug-for-alzheimer-disease",
+            "excerpt": "Dabora noted that remternetug also demonstrated an absence of immunogenicity, with no anti-drug antibodies observed, supporting its favorable tolerability profile.",
+            "published_date": "2026-04-15T14:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "field": "competitive_landscape[2].differentiation",
+        "citations": [
+          {
+            "url": "https://www.psychiatrictimes.com/view/updates-on-remternetug-for-alzheimer-disease",
+            "excerpt": "A key differentiator from currently approved amyloid-targeting therapies is its subcutaneous route of administration, which eliminates the need for infusion center visits and avoids infusion-related reactions. Dabora noted that remternetug also demonstrated an absence of immunogenicity, with no anti-drug antibodies observed, supporting its favorable tolerability profile.",
+            "published_date": "2026-04-15T14:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "field": "competitive_landscape[2].milestones",
+        "citations": [
+          {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13290110/",
+            "excerpt": "This prompted the sponsor to initiate another Phase III trial termed TRAILRUNNER-ALZ3, which started in 2024 and is evaluating the effects of remternetug on cognition in early AD patients, with completion expected in 2030.",
+            "published_date": "2025-08-08T00:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "field": "competitive_landscape[2].trial_context",
+        "citations": [
+          {
+            "url": "https://clinicaltrials.gov/study/NCT06653153",
+            "excerpt": "Clinical trial · NCT06653153 · 2024-515656-20-00 · U1111-1311-9148 · Phase 3 · Active, not recruiting · 1,400 participants (target) · Eli Lilly and Company · A Study of Remternetug Versus Placebo in Early Alzheimer's Disease Participants at Risk for Cognitive and Functional Decline",
+            "published_date": "2026-11-23T00:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "field": "competitive_landscape[2].administration",
+        "citations": [
+          {
+            "url": "https://dementias.today/story/registry-logs-completion-of-phase-3-trial-of-injected-amyloid-antibody-y0903",
+            "excerpt": "The public record for TRAILRUNNER-ALZ 1 now lists Eli Lilly's subcutaneous antibody remternetug as a completed phase 3 study, but the home-injection findings behind the current interest exist so far only as conference material, and no results are published.",
+            "published_date": "2026-08-09T22:59:26.000Z"
+          }
+        ]
+      },
+      {
+        "field": "competitive_landscape[2].latest_development",
+        "citations": [
+          {
+            "url": "https://dementias.today/story/registry-logs-completion-of-phase-3-trial-of-injected-amyloid-antibody-y0903",
+            "excerpt": "The registered record for TRAILRUNNER-ALZ 1 (ClinicalTrials.gov, NCT05463731), Eli Lilly's phase 3 study of the anti-amyloid antibody remternetug in early symptomatic Alzheimer's disease, now lists the study as completed, with an actual completion date of 12 May 2026.",
+            "published_date": "2026-08-09T22:59:26.000Z"
+          }
+        ]
+      },
+      {
+        "field": "actionable_findings[2]",
+        "citations": [
+          {
+            "url": "https://clinicaltrials.gov/study/NCT06653153",
+            "excerpt": "Clinical trial · NCT06653153 · 2024-515656-20-00 · U1111-1311-9148 · Phase 3 · Active, not recruiting · 1,400 participants (target) · Eli Lilly and Company · A Study of Remternetug Versus Placebo in Early Alzheimer's Disease Participants at Risk for Cognitive and Functional Decline",
+            "published_date": "2026-11-23T00:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "field": "competitive_landscape[3].company",
+        "citations": [
+          {
+            "url": "https://www.cell.com/cell/fulltext/S0092-8674(25)01368-6",
+            "excerpt": "Recent developments led to FDA-approved anti-Aβ immunization therapies (lecanemab and donanemab), while emerging data indicate early signs of biological halting based on tau PET measured slowing of tau pathology for tau-immunization (bepranemab, E2814) and antisense oligonucleotide (ASO)-based therapy (BIIB080).",
+            "published_date": "2025-12-24T00:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "field": "competitive_landscape[3].mechanism",
+        "citations": [
+          {
+            "url": "https://neurologyopen.bmj.com/content/8/1/e001396",
+            "excerpt": "Bepranemab is a recombinant, humanised, full-length immunoglobulin G4 monoclonal antibody binding to a mid-region tau epitope. We assessed safety, tolerability and pharmacokinetics of bepranemab in participants with PSP.",
+            "published_date": "2026-02-26T00:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "field": "competitive_landscape[3].phase",
+        "citations": [
+          {
+            "url": "https://adisinsight.springer.com/drugs/800051515?code=77445aa1-32a7-482f-be80-d1d8874b85ed&error=cookies_not_supported",
+            "excerpt": "UCB Biopharma plans a phase II trial in Alzheimer's disease (Early stage disease) (IV) in first half of 2027 - 26 Feb 2026 Bepranemab - UCB Biopharma receives Fast Track designation for Alzheimer's disease [IV,Infusion] in USA - 01 Aug 2025 UCB Biopharma completes a phase-II clinical trials in Alzheimer's disease in US, Belgium, Canada, France, Germany, Italy, Netherlands, Poland, Spain and the UK (IV) (NCT04867616)",
+            "published_date": "2026-08-10T00:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "field": "competitive_landscape[3].efficacy",
+        "citations": [
+          {
+            "url": "https://www.cell.com/cell/fulltext/S0092-8674(25)01368-6",
+            "excerpt": "In these latest trials, passive tau immunotherapy with bepranemab now successfully slowed tau pathology progression (tau PET; slowing tau accumulation by 33%–58% versus placebo after 80 weeks of treatment) and cognitive decline (Alzheimer's disease assessment scale-cognitive subscale 14-item version [ADAS-Cog14]; reduced by 21%–25% versus placebo) as secondary endpoints (TOGETHER-trial n = 466; Alzforum).<sup>98</sup><sup>,</sup><sup>99</sup><sup>,</sup><sup>100</sup><sup>,</sup><sup>101</sup> Although primary endpoints were not met in the whole study population, this trial now shows biological slowing of tau pathology (tau PET) associated with significant, moderate cognitive benefit (ADAS-Cog14) for tau-directed trials (Figures 1 and 2).",
+            "published_date": "2025-12-24T00:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "field": "competitive_landscape[3].safety",
+        "citations": [
+          {
+            "url": "https://www.ucb.com/newsroom/press-releases/article/ucb-presents-encouraging-data-on-bepranemab-in-early-alzheimer-s-disease-in-phase-2a-study-at-ctad-2024",
+            "excerpt": "Bepranemab had an acceptable safety profile and was generally well tolerated. Brain haemorrhagic and inflammatory changes were similar between placebo and bepranemab treatment arms. Incidence of Treatment Emergent Adverse Events (TEAEs), drug-related TEAEs, and TEAEs leading to dropout were comparable between the treatment arms. Most reported TEAEs were infections and infestations (placebo 50.3% / bepranemab 50.2%), nervous system disorders (placebo 40.1% / bepranemab 35.2%) and musculoskeletal disorders (placebo 26.8% / bepranemab 28.3%).",
+            "published_date": "2024-10-31T00:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "field": "competitive_landscape[3].differentiation",
+        "citations": [
+          {
+            "url": "https://www.cell.com/cell/fulltext/S0092-8674(25)01368-6",
+            "excerpt": "In these latest trials, passive tau immunotherapy with bepranemab now successfully slowed tau pathology progression (tau PET; slowing tau accumulation by 33%–58% versus placebo after 80 weeks of treatment) and cognitive decline (Alzheimer's disease assessment scale-cognitive subscale 14-item version [ADAS-Cog14]; reduced by 21%–25% versus placebo) as secondary endpoints (TOGETHER-trial n = 466; Alzforum).<sup>98</sup><sup>,</sup><sup>99</sup><sup>,</sup><sup>100</sup><sup>,</sup><sup>101</sup> Although primary endpoints were not met in the whole study population, this trial now shows biological slowing of tau pathology (tau PET) associated with significant, moderate cognitive benefit (ADAS-Cog14) for tau-directed trials (Figures 1 and 2).",
+            "published_date": "2025-12-24T00:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "field": "competitive_landscape[3].trial_context",
+        "citations": [
+          {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12739807/",
+            "excerpt": "Participants (aged 50–80 years) received bepranemab (45 mg/kg or 90 mg/kg, intravenously every 4 weeks) or placebo over an 80‐week treatment period. Participants received [ 18 F] Genentech tau probe 1 (GTP1) and underwent positron emission tomography (PET) imaging at Baseline, Week 56, and Week 80. Eligibility criteria included prodromal–mild AD (National Institute on Aging and the Alzheimer's Association 2018 Stage 3/4); cerebral amyloid beta presence (PET or cerebrospinal fluid); global Clinical Dementia Rating (CDR) score of 0.5; CDR‐Memory Box score ≥0.5.",
+            "published_date": "2025-12-25T00:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "field": "competitive_landscape[3].administration",
+        "citations": [
+          {
+            "url": "https://neurologyopen.bmj.com/content/8/1/e001396",
+            "excerpt": "Participants were randomised 3:1 to receive intravenous bepranemab (90 mg/kg) or placebo every 4 weeks for 52 weeks. Primary endpoint: incidence of treatment-emergent adverse events (TEAEs) from baseline to last visit.",
+            "published_date": "2026-02-26T00:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "field": "competitive_landscape[3].latest_development",
+        "citations": [
+          {
+            "url": "https://www.ucb.com/newsroom/press-releases/article/ucb-delivers-strong-results-raises-2026-guidance-and-positions-for-next-growth-phase",
+            "excerpt": "Bepranemab advancing to a Phase 2 study in H1 2027.",
+            "published_date": "2026-07-30T00:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "field": "actionable_findings[3]",
+        "citations": [
+          {
+            "url": "https://www.cell.com/cell/fulltext/S0092-8674(25)01368-6",
+            "excerpt": "In these latest trials, passive tau immunotherapy with bepranemab now successfully slowed tau pathology progression (tau PET; slowing tau accumulation by 33%–58% versus placebo after 80 weeks of treatment) and cognitive decline (Alzheimer's disease assessment scale-cognitive subscale 14-item version [ADAS-Cog14]; reduced by 21%–25% versus placebo) as secondary endpoints (TOGETHER-trial n = 466; Alzforum).<sup>98</sup><sup>,</sup><sup>99</sup><sup>,</sup><sup>100</sup><sup>,</sup><sup>101</sup> Although primary endpoints were not met in the whole study population, this trial now shows biological slowing of tau pathology (tau PET) associated with significant, moderate cognitive benefit (ADAS-Cog14) for tau-directed trials (Figures 1 and 2).",
+            "published_date": "2025-12-24T00:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "field": "competitive_landscape[4].company",
+        "citations": [
+          {
+            "url": "https://investors.biogen.com/news-releases/news-release-details/topline-results-phase-2-celia-study-diranersen-biib080-first",
+            "excerpt": "(Nasdaq: BIIB) today announced compelling topline results from the Phase 2 CELIA study evaluating diranersen (BIIB080), an investigational antisense oligonucleotide (ASO) therapy targeting tau, in individuals with early Alzheimer’s disease.",
+            "published_date": "2026-05-14T10:59:37.000Z"
+          }
+        ]
+      },
+      {
+        "field": "competitive_landscape[4].mechanism",
+        "citations": [
+          {
+            "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13290110/",
+            "excerpt": "BIIB080 (Biogen), acts through a novel mechanism involving an anti-sense oligonucleotide (ASO) that binds to tau pre-mRNA and mRNA, leading to the alteration of protein synthesis and function 15.",
+            "published_date": "2025-08-08T00:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "field": "competitive_landscape[4].phase",
+        "citations": [
+          {
+            "url": "https://clinicaltrials.gov/study/NCT05399888",
+            "excerpt": "Clinical trial · NCT05399888 · 2022-501644-15-01 · Phase 2 · Active, not recruiting · 416 participants (actual) · Biogen · A Randomized, Double-Blind, Placebo-Controlled, Parallel-Group Study to Assess the Efficacy, Safety, and Tolerability of BIIB080 in Subjects With Mild Cognitive Impairment Due to Alzheimer's Disease or Mild Alzheimer's Disease Dementia",
+            "published_date": "2026-06-30T00:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "field": "competitive_landscape[4].efficacy",
+        "citations": [
+          {
+            "url": "https://www.cell.com/cell/fulltext/S0092-8674(25)01368-6",
+            "excerpt": "Tau PET showed reduced tau accumulation in BIIB080 versus placebo arms at week 25 (n = 13), and at 100 weeks versus baseline across all regions assessed in the BIIB080 arm (n = 12).<sup>95</sup><sup>,</sup><sup>96</sup> The result in the BIIB080 arm was associated with suggested favorable trends in cognitive outcomes<sup>95</sup><sup>,</sup><sup>96</sup> (Alzforum ADPD 2023, CTAD 2023<sup>97</sup>); BIIB080 was fast-tracked by the FDA in April 2025.",
+            "published_date": "2025-12-24T00:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "field": "competitive_landscape[4].safety",
+        "citations": [
+          {
+            "url": "https://clinicaltrials.gov/study/NCT05399888",
+            "excerpt": "Clinical trial · NCT05399888 · 2022-501644-15-01 · Phase 2 · Active, not recruiting · 416 participants (actual) · Biogen · A Randomized, Double-Blind, Placebo-Controlled, Parallel-Group Study to Assess the Efficacy, Safety, and Tolerability of BIIB080 in Subjects With Mild Cognitive Impairment Due to Alzheimer's Disease or Mild Alzheimer's Disease Dementia",
+            "published_date": "2026-06-30T00:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "field": "competitive_landscape[4].differentiation",
+        "citations": [
+          {
+            "url": "https://www.cell.com/cell/fulltext/S0092-8674(25)01368-6",
+            "excerpt": "Tau PET showed reduced tau accumulation in BIIB080 versus placebo arms at week 25 (n = 13), and at 100 weeks versus baseline across all regions assessed in the BIIB080 arm (n = 12).<sup>95</sup><sup>,</sup><sup>96</sup> The result in the BIIB080 arm was associated with suggested favorable trends in cognitive outcomes<sup>95</sup><sup>,</sup><sup>96</sup> (Alzforum ADPD 2023, CTAD 2023<sup>97</sup>); BIIB080 was fast-tracked by the FDA in April 2025.",
+            "published_date": "2025-12-24T00:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "field": "competitive_landscape[4].trial_context",
+        "citations": [
+          {
+            "url": "https://www.cell.com/cell/fulltext/S0092-8674(25)01368-6",
+            "excerpt": "Tau PET showed reduced tau accumulation in BIIB080 versus placebo arms at week 25 (n = 13), and at 100 weeks versus baseline across all regions assessed in the BIIB080 arm (n = 12).<sup>95</sup><sup>,</sup><sup>96</sup> The result in the BIIB080 arm was associated with suggested favorable trends in cognitive outcomes<sup>95</sup><sup>,</sup><sup>96</sup> (Alzforum ADPD 2023, CTAD 2023<sup>97</sup>); BIIB080 was fast-tracked by the FDA in April 2025.",
+            "published_date": "2025-12-24T00:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "field": "competitive_landscape[4].administration",
+        "citations": [
+          {
+            "url": "https://clinicaltrials.gov/study/NCT05399888",
+            "excerpt": "# A Study to Learn About the Safety of Diranersen (BIIB080) Injections and Whether They Can Improve Symptoms of Participants With Mild Cognitive Impairment Due to Alzheimer's Disease (AD) or Mild AD Dementia Between 50 to 80 Years of Age (CELIA) (Clinical trial, NCT05399888)",
+            "published_date": "2026-06-30T00:00:00.000Z"
+          }
+        ]
+      },
+      {
+        "field": "competitive_landscape[4].latest_development",
+        "citations": [
+          {
+            "url": "https://trialendpoints.com/press-releases/new-diranersen-data-at-ctad-mark-continued-progress-toward-combination-therapies-for-alzheimer-s-says-the-addf-20261118dc01457",
+            "excerpt": "NEW YORK, Nov. 18, 2026 /PRNewswire/ -- Today at the Clinical Trials on Alzheimer's Disease (CTAD) conference in Boston, Biogen presented new data from the Phase 2 CELIA study of diranersen (BIIB080), an investigational therapy designed to reduce the production of tau in people with early Alzheimer's disease. The new data, which suggest diranersen's clinical benefit may grow with longer treatment, build on results presented in July, when the drug produced strong reductions in tau and signals of slowed cognitive decline, despite missing its primary endpoint.",
+            "published_date": "2026-11-18T16:36:00.000Z"
+          }
+        ]
+      },
+      {
+        "field": "actionable_findings[4]",
+        "citations": [
+          {
+            "url": "https://www.cell.com/cell/fulltext/S0092-8674(25)01368-6",
+            "excerpt": "Tau PET showed reduced tau accumulation in BIIB080 versus placebo arms at week 25 (n = 13), and at 100 weeks versus baseline across all regions assessed in the BIIB080 arm (n = 12).<sup>95</sup><sup>,</sup><sup>96</sup> The result in the BIIB080 arm was associated with suggested favorable trends in cognitive outcomes<sup>95</sup><sup>,</sup><sup>96</sup> (Alzforum ADPD 2023, CTAD 2023<sup>97</sup>); BIIB080 was fast-tracked by the FDA in April 2025.",
+            "published_date": "2025-12-24T00:00:00.000Z"
+          }
+        ]
+      }
+    ]
+  }
+}
